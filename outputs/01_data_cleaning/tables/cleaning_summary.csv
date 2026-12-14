@@ -1,0 +1,4 @@
+dataset,raw_records,failed_parsing,failed_standardisation,duplicate_records_removed,final_molecules
+freesolv,642,0,0,0,642
+esol,1128,0,0,11,1117
+lipophilicity,4200,0,0,0,4200

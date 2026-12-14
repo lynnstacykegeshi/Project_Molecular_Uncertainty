@@ -1,0 +1,4 @@
+dataset,source_file,original_id_column,original_smiles_column,original_target_column,target_units
+freesolv,SAMPL.csv,iupac,smiles,expt,"hydration free energy, kcal/mol"
+esol,delaney-processed.csv,Compound ID,smiles,measured log solubility in mols per litre,"log solubility, log(mol/L)"
+lipophilicity,Lipophilicity.csv,CMPD_CHEMBLID,smiles,exp,logD at pH 7.4

@@ -1,0 +1,4 @@
+dataset,n,target_mean,target_sd,target_min,target_max,mol_wt_median,mol_wt_max
+esol,1117,-3.05,2.09,-11.6,1.58,182.17,780.95
+freesolv,642,-3.8,3.85,-25.47,3.43,120.88,498.66
+lipophilicity,4200,2.19,1.2,-1.5,4.5,388.4,1620.69

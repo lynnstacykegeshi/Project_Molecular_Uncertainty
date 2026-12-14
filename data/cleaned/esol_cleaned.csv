@@ -1,0 +1,1118 @@
+dataset,mol_id,smiles,target,mol_wt
+esol,Amigdalin,N#CC(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)c1ccccc1,-0.77,457.4320000000001
+esol,Fenfuram,Cc1occc1C(=O)Nc1ccccc1,-3.3,201.22500000000002
+esol,citral,CC(C)=CCCC(C)=CC=O,-2.06,152.237
+esol,Picene,c1ccc2c(c1)ccc1c2ccc2c3ccccc3ccc21,-7.87,278.354
+esol,Thiophene,c1ccsc1,-1.33,84.14299999999999
+esol,benzothiazole,c1ccc2scnc2c1,-1.5,135.191
+esol,"2,2,4,6,6'-PCB",Clc1cc(Cl)c(-c2c(Cl)cccc2Cl)c(Cl)c1,-7.32,326.437
+esol,Estradiol,CC12CCC3c4ccc(O)cc4CCC3C1CCC2O,-5.03,272.388
+esol,Dieldrin,ClC1=C(Cl)C2(Cl)C3C4CC(C5OC45)C3C1(Cl)C2(Cl)Cl,-6.29,380.913
+esol,Rotenone,C=C(C)C1Cc2c(ccc3c2OC2COc4cc(OC)c(OC)cc4C2C3=O)O1,-4.42,394.42300000000023
+esol,2-pyrrolidone,O=C1CCCN1,1.07,85.10600000000001
+esol,2-Chloronapthalene,Clc1ccc2ccccc2c1,-4.14,162.61899999999997
+esol,1-Pentene ,C=CCCC,-2.68,70.135
+esol,Primidone,CCC1(c2ccccc2)C(=O)NCNC1=O,-2.64,218.256
+esol,Tetradecane,CCCCCCCCCCCCCC,-7.96,198.39399999999995
+esol,2-Chloropropane,CC(C)Cl,-1.41,78.542
+esol,2-Methylbutanol,CCC(C)CO,-0.47,88.14999999999999
+esol,Benzonitrile,N#Cc1ccccc1,-1.0,103.12399999999997
+esol,Diazinon,CCOP(=S)(OCC)Oc1cc(C)nc(C(C)C)n1,-3.64,304.35200000000003
+esol,2-Undecanol,CCCCCCCCCC(C)O,-2.94,172.312
+esol,"2,2',3,4,6-PCB",Clc1ccc(-c2c(Cl)ccc(Cl)c2Cl)c(Cl)c1,-7.43,326.437
+esol,Lenacil,O=c1[nH]c2c(c(=O)n1C1CCCCC1)CCC2,-4.593999999999999,234.29899999999995
+esol,Phorate,CCOP(=S)(OCC)SCSCC,-4.11,260.38599999999997
+esol,Phenacetin,CCOc1ccc(NC(C)=O)cc1,-2.35,179.219
+esol,Dinitramine,CCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)c(N)c1[N+](=O)[O-],-5.47,322.243
+esol,1-Heptanol,CCCCCCCO,-1.81,116.204
+esol,Theophylline,Cn1c(=O)c2[nH]cnc2n(C)c1=O,-1.39,180.16699999999997
+esol,Butethal,CCCCC1(CC)C(=O)NC(=O)NC1=O,-1.661,212.249
+esol,"P,P'-DDE",ClC(Cl)=C(c1ccc(Cl)cc1)c1ccc(Cl)cc1,-6.9,318.0300000000001
+esol,Methyl octanoate,CCCCCCCC(=O)OC,-3.17,158.24099999999999
+esol,"1,4-Diethylbenzene ",CCc1ccc(CC)cc1,-3.75,134.22199999999998
+esol,Terbufos,CCOP(=S)(OCC)SCSC(C)(C)C,-4.755,288.44
+esol,Phenmedipham,COC(=O)Nc1cccc(OC(=O)Nc2cccc(C)c2)c1,-4.805,300.314
+esol,"1,1-Dichloroethylene",C=C(Cl)Cl,-1.64,96.94399999999999
+esol,1-Methylfluorene,Cc1cccc2c1Cc1ccccc1-2,-5.22,180.25000000000003
+esol,Valeraldehyde,CCCCC=O,-0.85,86.13399999999999
+esol,Diphenylamine,c1ccc(Nc2ccccc2)cc1,-3.504,169.227
+esol,Fenothiocarb,CN(C)C(=O)SCCCCOc1ccccc1,-3.927,253.367
+esol,Piperophos,CCCOP(=S)(OCCC)SCC(=O)N1CCCCC1C,-4.15,353.4900000000001
+esol,1-Iodoheptane,CCCCCCCI,-4.81,226.101
+esol,3-Chlorobiphenyl,Clc1cccc(-c2ccccc2)c1,-4.88,188.657
+esol,4-Pentene-1-ol,C=CCCCO,-0.15,86.134
+esol,Cyclobutyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCC2)C(=O)N1,-1.655,168.15200000000002
+esol,menthol,CC1CCC(C(C)C)C(O)C1,-2.53,156.269
+esol,Isopropyl formate,CC(C)OC=O,-0.63,88.106
+esol,2-Heptanol ,CCCCCC(C)O,-1.55,116.20399999999998
+esol,p-Bromoacetanilide,CC(=O)Nc1ccc(Br)cc1,-3.083,214.06199999999998
+esol,brompyrazone,Nc1cnn(-c2ccccc2)c(=O)c1Br,-3.127,266.098
+esol,nifedipine,COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-],-4.76,346.33900000000017
+esol,"2,7-dimethylquinoline",Cc1ccc2ccc(C)nc2c1,-1.94,157.216
+esol,1-Octyne ,C#CCCCCCC,-3.66,110.19999999999999
+esol,cyclobarbital,CCC1(C2=CCCCC2)C(=O)NC(=O)NC1=O,-2.17,236.27099999999993
+esol,Chrysene,c1ccc2c(c1)ccc1c3ccccc3ccc21,-8.057,228.29399999999998
+esol,Bromacil,CCC(C)n1c(=O)[nH]c(C)c(Br)c1=O,-2.523,261.11899999999997
+esol,"2,2',3,3',5,6-PCB",Clc1cccc(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1Cl,-8.6,360.88200000000006
+esol,2-Methylphenol,Cc1ccccc1O,-0.62,108.13999999999999
+esol,"2,2,5-Trimethylhexane",CC(C)CCC(C)(C)C,-5.05,128.259
+esol,"1,4-Dimethylnaphthalene ",Cc1ccc(C)c2ccccc12,-4.14,156.228
+esol,6-Methylchrysene,Cc1cc2c3ccccc3ccc2c2ccccc12,-6.57,242.321
+esol,2-Pentanone,CCCC(C)=O,-0.19,86.13399999999999
+esol,"2,2',3,3',5,5',6,6'-PCB",Clc1cc(Cl)c(Cl)c(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1Cl,-9.15,429.77200000000016
+esol,Methyl butyrate,CCCOC(=O)CC,-0.82,116.15999999999998
+esol,Triamcinolone,CC12C=CC(=O)C=C1CCC1C3CC(O)C(O)(C(=O)CO)C3(C)CC(O)C12F,-3.68,394.43900000000014
+esol,p-Aminophenol,Nc1ccc(O)cc1,-0.8,109.12799999999999
+esol,Benznidazole,O=C(Cn1ccnc1[N+](=O)[O-])NCc1ccccc1,-2.81,260.253
+esol,"Atovaquone(0,430mg/ml) - neutral",O=C1C(O)=C(C2CCC(c3ccc(Cl)cc3)CC2)C(=O)c2ccccc21,-5.931,366.84400000000016
+esol,Trietazine,CCNc1nc(Cl)nc(N(CC)CC)n1,-4.06,229.71499999999997
+esol,Pyrazinamide,NC(=O)c1cnccn1,-0.667,123.11499999999998
+esol,Carbromal,CCC(Br)(CC)C(=O)NC(N)=O,-2.68,237.09699999999998
+esol,"2,2'-PCB",Clc1ccccc1-c1ccccc1Cl,-5.27,223.102
+esol,nitrofurantoin,O=C1CN(N=Cc2ccc([N+](=O)[O-])o2)C(=O)N1,-3.38,238.15899999999996
+esol,Nitrofen,O=[N+]([O-])c1ccc(Oc2ccc(Cl)cc2Cl)cc1,-5.46,284.09799999999996
+esol,Camphor,CC12CCC(CC1=O)C2(C)C,-1.96,152.237
+esol,5-Allyl-5-phenylbarbital,C=CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,-2.369,244.25
+esol,Pentyl propanoate,CCCCC(=O)OCC,-2.25,130.18699999999998
+esol,Isopentyl acetate,CC(=O)OCCC(C)C,-1.92,130.18699999999998
+esol,3-Hexanoyloxymethylphenyltoin,CCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-5.886,380.444
+esol,"2,3',5-PCB",Clc1cccc(-c2cc(Cl)ccc2Cl)c1,-6.01,257.547
+esol,1-Bromopropane,CCCBr,-1.73,122.993
+esol,Propiconazole,CCCC1COC(Cn2cncn2)(c2ccc(Cl)cc2Cl)O1,-3.4930000000000003,342.2260000000001
+esol,Formothion,COP(=S)(OC)SCC(=O)N(C)C=O,-1.995,257.27299999999997
+esol,4-methylpteridine,Cc1ncnc2nccnc12,-0.466,146.15299999999996
+esol,Thiourea,NC(N)=S,0.32,76.12400000000001
+esol,p-Xylene ,Cc1ccc(C)cc1,-2.77,106.16799999999999
+esol,"1,2-Diethylbenzene",CCc1ccccc1CC,-3.28,134.22199999999998
+esol,Hexachloroethane,ClC(Cl)(Cl)C(Cl)(Cl)Cl,-3.67,236.74
+esol,Flucythrinate,CC(C)C(C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1)c1ccc(OC(F)F)cc1,-6.876,451.46900000000005
+esol,1-Nitropropane,CCC[N+](=O)[O-],-0.8,89.09399999999998
+esol,Menthone,CC1CCC(C(C)C)C(=O)C1,-2.35,154.253
+esol,RTI 24,CCN1c2cc(Cl)ccc2NC(=O)c2cccnc21,-5.36,273.723
+esol,"2,3-Dichloronitrobenzene",O=[N+]([O-])c1cccc(Cl)c1Cl,-3.48,192.00100000000003
+esol,thiamylal,C=CCC1(C(C)CCC)C(=O)NC(=S)NC1=O,-3.46,254.35500000000002
+esol,Fluoranthene,c1ccc2c(c1)-c1cccc3cccc-2c13,-6.0,202.25599999999997
+esol,Propylisopropylether,CCCOC(C)C,-1.34,102.17699999999998
+esol,"1,3-Dimethylnaphthalene",Cc1cc(C)c2ccccc2c1,-4.29,156.22799999999998
+esol,diethylstilbestrol,CCC(=C(CC)c1ccc(O)cc1)c1ccc(O)cc1,-4.07,268.356
+esol,Chlorothalonil,N#Cc1c(Cl)c(Cl)c(Cl)c(C#N)c1Cl,-5.64,265.914
+esol,"2,3',4',5-PCB",Clc1ccc(Cl)c(-c2ccc(Cl)c(Cl)c2)c1,-7.25,291.992
+esol,styrene oxide,c1ccc(C2CO2)cc1,-1.6,120.15099999999995
+esol,Isopropylbenzene ,CC(C)c1ccccc1,-3.27,120.19499999999995
+esol,Deoxycorticosterone,CC12CCC(=O)C=C1CCC1C2CCC2(C)C(C(=O)CO)CCC12,-3.45,330.4680000000001
+esol,chlorquinox,Clc1c(Cl)c(Cl)c2nccnc2c1Cl,-5.43,267.93
+esol,L-arabinose,OC1COC(O)C(O)C1O,0.39,150.13
+esol,Dichloromethane,ClCCl,-0.63,84.93299999999999
+esol,1-Ethylnaphthalene ,CCc1cccc2ccccc12,-4.17,156.22799999999998
+esol,Methyl formate,COC=O,0.58,60.05200000000001
+esol,o-Nitrophenol,O=[N+]([O-])c1ccccc1O,-1.74,139.10999999999999
+esol,thymine,Cc1c[nH]c(=O)[nH]c1=O,-1.506,126.115
+esol,2-Methylpropane,CC(C)C,-2.55,58.123999999999995
+esol,Inosine,OCC1OC(n2cnc3c(O)ncnc32)C(O)C1O,-1.23,268.22900000000004
+esol,Ioxynil,N#Cc1cc(I)c(O)c(I)c1,-3.61,370.91499999999996
+esol,Niclosamide,O=C(Nc1ccc([N+](=O)[O-])cc1Cl)c1cc(Cl)ccc1O,-4.7,327.1230000000001
+esol,Pentane,CCCCC,-3.18,72.151
+esol,Phenol,Oc1ccccc1,0.0,94.11299999999999
+esol,2-aminoanthracene,Nc1ccc2cc3ccccc3cc2c1,-5.17,193.249
+esol,theobromine,Cn1cnc2c1c(=O)[nH]c(=O)n2C,-2.523,180.16699999999997
+esol,Isoquinoline,c1ccc2cnccc2c1,-1.45,129.16199999999998
+esol,Anilofos,COP(=S)(OC)SCC(=O)N(c1ccc(Cl)cc1)C(C)C,-4.432,367.86
+esol,Hexylbenzene ,CCCCCCc1ccccc1,-5.21,162.276
+esol,2-Chlorobiphenyl,Clc1ccccc1-c1ccccc1,-4.54,188.657
+esol,2-Methyl-1-Pentene,C=C(C)CCC,-3.03,84.16199999999999
+esol,"2,3,4-Trimethylpentane",CC(C)C(C)C(C)C,-4.8,114.23199999999999
+esol,Pentachlorobenzene,Clc1cc(Cl)c(Cl)c(Cl)c1Cl,-5.65,250.339
+esol,m-Nitrophenol,O=[N+]([O-])c1cccc(O)c1,-1.01,139.10999999999999
+esol,1-Decene,C=CCCCCCCCC,-5.51,140.26999999999998
+esol,Glyceryl triacetate,CC(=O)OCC(COC(C)=O)OC(C)=O,-0.6,218.20499999999998
+esol,dimethirimol,CCCCc1c(C)nc(N(C)C)nc1O,-2.24,209.29299999999998
+esol,Cyfluthrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c1ccc(F)c(Oc2ccccc2)c1,-7.337000000000001,434.29400000000015
+esol,Pyridine,c1ccncc1,0.76,79.10199999999998
+esol,1-Bromoheptane,CCCCCCCBr,-4.43,179.101
+esol,"3,4-Dimethylpyridine",Cc1ccncc1C,0.36,107.15599999999999
+esol,Fludrocortisone,CC12CCC(=O)C=C1CCC1C3CCC(O)(C(=O)CO)C3(C)CC(O)C12F,-3.43,380.45600000000013
+esol,ethiofencarb,CCSCc1ccccc1OC(=O)NC,-2.09,225.313
+esol,Malonic acid diethylester,CCOC(=O)CC(=O)OCC,-0.82,160.16899999999998
+esol,d-Limonene,C=C(C)C1CC=C(C)CC1,-4.26,136.238
+esol,Indan,c1ccc2c(c1)CCC2,-3.04,118.17899999999997
+esol,p-t-Butylphenol,CC(C)(C)c1ccc(O)cc1,-2.41,150.22099999999998
+esol,Cyclopropyl-5-spirobarbituric acid,O=C1NC(=O)C2(CC2)C(=O)N1,-1.886,154.125
+esol,m-Chloroiodobenzene,Clc1cccc(I)c1,-3.55,238.45499999999998
+esol,1-Bromonapthalene,Brc1cccc2ccccc12,-4.35,207.07
+esol,trans-2-Pentene ,C/C=C/CC,-2.54,70.135
+esol,"2,6-Dimethylpyridine",Cc1cccc(C)n1,0.45,107.156
+esol,Trichloroethylene,ClC=C(Cl)Cl,-1.96,131.389
+esol,1-Napthylamine,Nc1cccc2ccccc12,-1.92,143.189
+esol,m-Xylene ,Cc1cccc(C)c1,-2.82,106.16799999999999
+esol,2-hydroxypteridine,Oc1ncc2nccnc2n1,-1.947,148.125
+esol,Methanol,CO,1.57,32.042
+esol,Amobarbital,CCC1(CCC(C)C)C(=O)NC(=O)NC1=O,-2.468,226.27599999999998
+esol,2-Butanone,CCC(C)=O,0.52,72.107
+esol,5-fluorouracil,O=c1[nH]cc(F)c(=O)[nH]1,-1.077,130.078
+esol,tubercidin,Nc1ncnc2c1ccn2C1OC(CO)C(O)C1O,-1.95,266.257
+esol,"1,3-Benzenediol",Oc1cccc(O)c1,0.81,110.11199999999998
+esol,1-Hexanol,CCCCCCO,-1.24,102.17699999999999
+esol,1-Chloropentane,CCCCCCl,-2.73,106.596
+esol,"1,3-Butadiene",C=CC=C,-1.87,54.09199999999999
+esol,Propyl acetate,CCCOC(C)=O,-0.72,102.13299999999998
+esol,"5,6,7,8-tetrahydro-2-naphthol",Oc1ccc2c(c1)CCCC2,-1.99,148.205
+esol,chloroacetamide,NC(=O)CCl,-0.02,93.513
+esol,Iodofenphos,COP(=S)(OC)Oc1cc(Cl)c(I)cc1Cl,-6.62,413.0
+esol,4-Chlorotoluene,Cc1ccc(Cl)cc1,-3.08,126.586
+esol,Metribuzin,CSc1nnc(C(C)(C)C)c(=O)n1N,-2.253,214.29399999999998
+esol,Tricresyl phosphate,Cc1ccc(OP(=O)(Oc2cccc(C)c2)Oc2ccccc2C)cc1,-6.01,368.3690000000001
+esol,Caproaldehyde,CCCCCC=O,-1.3,100.16099999999999
+esol,Butamben,CCCCOC(=O)c1ccc(N)cc1,-3.082,193.24599999999998
+esol,RTI 3,Cc1ccc2c(c1)Oc1ncc(N)cc1C(=O)N2C,-3.043,255.277
+esol,Nerol,CC(C)=CCC/C(C)=C\CO,-2.46,154.253
+esol,"2,4'-PCB",Clc1ccc(-c2ccccc2Cl)cc1,-5.28,223.102
+esol,3-Octanoyloxymethylphenytoin,CCCCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-6.523,408.498
+esol,Nitroethane,CC[N+](=O)[O-],-0.22,75.067
+esol,Ethalfluralin,C=C(C)CN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],-6.124,333.266
+esol,"1,2,3,4-Tetrachlorobenzene",Clc1ccc(Cl)c(Cl)c1Cl,-4.57,215.894
+esol,Meprobamate,CCCC(C)(COC(N)=O)COC(N)=O,-1.807,218.25299999999996
+esol,pregnenolone,CC(=O)C1CCC2C3CC=C4CC(O)CCC4(C)C3CCC12C,-4.65,316.48500000000007
+esol,Iodomethane,CI,-1.0,141.939
+esol,cycloheximide,CC1CC(C)C(=O)C(C(O)CC2CC(=O)NC(=O)C2)C1,-1.13,281.35200000000003
+esol,3-Heptanoyloxymethylphenytoin,CCCCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-6.301,394.471
+esol,isophorone,CC1=CC(=O)CC(C)(C)C1,-1.06,138.20999999999998
+esol,Butabarbital,CCC(C)C1(CC)C(=O)NC(=O)NC1=O,-2.39,212.24899999999997
+esol,5-Nonanone,CCCCC(=O)CCCC,-2.58,142.242
+esol,Glutethimide,CCC1(c2ccccc2)CCC(=O)NC1=O,-2.337,217.268
+esol,3-Methylpentane,CCC(C)CC,-3.68,86.178
+esol,Etofenprox,CCOc1ccc(C(C)(C)COCc2cccc(Oc3ccccc3)c2)cc1,-8.6,376.49600000000004
+esol,Methaqualone,Cc1ccccc1-n1c(C)nc2ccccc2c1=O,-2.925,250.30100000000002
+esol,Chloroacetonitrile,N#CCCl,-0.092,75.498
+esol,Trichloronate,CCOP(=S)(CC)Oc1cc(Cl)c(Cl)cc1Cl,-5.752000000000001,333.60400000000004
+esol,Ethisterone,C#CC1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,-5.66,312.45300000000003
+esol,Pyridazine,c1ccnnc1,1.1,80.08999999999999
+esol,"1,2,3,5-Tetrachlorobenzene",Clc1cc(Cl)c(Cl)c(Cl)c1,-4.63,215.894
+esol,Diosgenin,CC1COC2CC3(C)C(CC4C5C=C6CC(O)CCC6(C)CC5CCC43C)OC2C1,-7.32,414.63000000000017
+esol,o-Aminophenol,Nc1ccccc1O,-0.72,109.12799999999999
+esol,Ethyl nonanoate,CCCCCCCCC(=O)OCC,-3.8,186.295
+esol,metalaxyl,COCC(=O)N(c1c(C)cccc1C)C(C)C(=O)OC,-1.601,279.336
+esol,Propoxur,CNC(=O)Oc1ccccc1OC(C)C,-2.05,209.24499999999998
+esol,2-Chlorobutane,CCC(C)Cl,-1.96,92.569
+esol,2-Napthol,Oc1ccc2ccccc2c1,-2.28,144.17299999999997
+esol,Oxadiazon,CC(C)Oc1cc(-n2nc(C(C)(C)C)oc2=O)c(Cl)cc1Cl,-5.696000000000001,345.22600000000017
+esol,1-Hexyne ,C#CCCCC,-2.36,82.14599999999999
+esol,1-Nonyne ,C#CCCCCCCC,-4.24,124.22699999999999
+esol,2-Chlorotoluene,Cc1ccccc1Cl,-3.52,126.586
+esol,Diisopropyl ether ,CC(C)OC(C)C,-1.1,102.17699999999999
+esol,Dapsone,Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1,-3.094,248.307
+esol,Methyl hydrazine,CNN,1.34,46.073
+esol,Propyne,C#CC,-0.41,40.065000000000005
+esol,Phoxim,CCOP(=S)(OCC)ON=C(C#N)c1ccccc1,-4.862,298.304
+esol,Propetamphos,CCNP(=S)(OC)OC(C)=CC(=O)OC(C)C,-3.408,281.314
+esol,Acrolein,C=CC=O,0.57,56.064
+esol,Hypoxanthine,O=c1[nH]cnc2nc[nH]c12,-2.296,136.114
+esol,6-hydroxyquinoline,Oc1ccc2ncccc2c1,-2.16,145.161
+esol,Fluorobenzene,Fc1ccccc1,-1.8,96.10399999999998
+esol,1-Chloropropane,CCCCl,-1.47,78.542
+esol,Ethyl acetate,CCOC(C)=O,-0.04,88.106
+esol,"2,2-Dimethylpentane",CCCC(C)(C)C,-4.36,100.20499999999998
+esol,Pentamethylbenzene,Cc1cc(C)c(C)c(C)c1C,-4.0,148.249
+esol,eucalyptol,CC12CCC(CC1)C(C)(C)O2,-1.64,154.253
+esol,dibutyl sebacate,CCCCOC(=O)CCCCCCCCC(=O)OCCCC,-3.896,314.46600000000007
+esol,"4,4'-PCB",Clc1ccc(-c2ccc(Cl)cc2)cc1,-6.56,223.102
+esol,"2,3-Dimethylpyridine",Cc1cccnc1C,0.38,107.156
+esol,Carvone,C=C(C)C1CC=C(C)C(=O)C1,-2.06,150.22099999999998
+esol,Carbophenthion,CCOP(=S)(OCC)SCSc1ccc(Cl)cc1,-5.736000000000001,342.875
+esol,"Etoposide (148-167,25mg/ml)",COc1cc(C2c3cc4c(cc3C(OC3OC5COC(C)OC5C(O)C3O)C3COC(=O)C23)OCO4)cc(OC)c1O,-3.571,588.5620000000001
+esol,Perylene,c1cc2cccc3c4cccc5cccc(c(c1)c23)c54,-8.804,252.31599999999997
+esol,"2,4-Dinitrotoluene",Cc1ccc([N+](=O)[O-])cc1[N+](=O)[O-],-2.82,182.135
+esol,2-bromonaphthalene,Brc1ccc2ccccc2c1,-4.4,207.07000000000002
+esol,Formetanate,CNC(=O)Oc1cccc(N=CN(C)C)c1,-2.34,221.26
+esol,6-methoxypteridine,COc1cnc2ncncc2n1,-1.139,162.15200000000002
+esol,nevirapine,Cc1ccnc2c1NC(=O)c1cccnc1N2C1CC1,-3.19,266.30400000000003
+esol,Isazofos,CCOP(=S)(OCC)Oc1nc(Cl)n(C(C)C)n1,-3.658,313.747
+esol,"2-Methyl-1,3-Butadiene ",C=CC(=C)C,-2.03,68.11900000000001
+esol,linalool,C=CC(C)(O)CCC=C(C)C,-1.99,154.253
+esol,Fenthion,COP(=S)(OC)Oc1ccc(SC)c(C)c1,-4.57,278.335
+esol,Cyclohexanol ,OC1CCCCC1,-0.44,100.161
+esol,5-Allyl-5-methylbarbital,C=CCC1(C)C(=O)NC(=O)NC1=O,-1.16,182.17899999999997
+esol,Epiandrosterone,CC12CCC3C(CCC4CC(O)CCC43C)C1CCC2=O,-4.16,290.447
+esol,mannitol,OCC(O)C(O)C(O)C(O)CO,0.06,182.172
+esol,4-Methylbiphenyl,Cc1ccc(-c2ccccc2)cc1,-4.62,168.239
+esol,Atrazine,CCNc1nc(Cl)nc(NC(C)C)n1,-3.85,215.68800000000002
+esol,Phenylthiourea,NC(=S)Nc1ccccc1,-1.77,152.22199999999998
+esol,4-Heptanone,CCCC(=O)CCC,-1.3,114.18799999999999
+esol,"3,3-Dimethyl-2-butanone",CC(=O)C(C)(C)C,-0.72,100.16099999999999
+esol,4-Chlorophenol ,Oc1ccc(Cl)cc1,-0.7,128.558
+esol,Cyclohexanone,O=C1CCCCC1,-0.6,98.14500000000001
+esol,m-Methylaniline,Cc1cccc(N)c1,-0.85,107.156
+esol,Trichloroacetonitrile,N#CC(Cl)(Cl)Cl,-2.168,144.388
+esol,norflurazon,CNc1cnn(-c2cccc(C(F)(F)F)c2)c(=O)c1Cl,-4.046,303.67100000000005
+esol,2-Decanone,CCCCCCCCC(C)=O,-3.3,156.269
+esol,Ipazine,CCN(CC)c1nc(Cl)nc(NC(C)C)n1,-3.785,243.74200000000002
+esol,Benzocaine,CCOC(=O)c1ccc(N)cc1,-2.616,165.19199999999998
+esol,"1,2,4-Trichlorobenzene",Clc1ccc(Cl)c(Cl)c1,-3.59,181.449
+esol,Triazolam,Cc1nnc2n1-c1ccc(Cl)cc1C(c1ccccc1Cl)=NC2,-4.09,343.2170000000001
+esol,"1,2-Benzenediol",Oc1ccccc1O,0.62,110.11199999999998
+esol,Reverse Transcriptase inhibitor 1,CCN1c2ncccc2C(=O)N(C)c2cccnc21,-2.62,254.29299999999998
+esol,Dimethyl sulfide,CSC,-0.45,62.137
+esol,2-Bromotoluene,Cc1ccccc1Br,-2.23,171.03699999999998
+esol,O-Ethyl carbamate,CCOC(N)=O,0.85,89.09400000000001
+esol,megestrol acetate,CC(=O)OC1(C(C)=O)CCC2C3C=C(C)C4=CC(=O)CCC4(C)C3CCC21C,-5.35,384.5160000000002
+esol,"2,4-Dimethyl-3-pentanol",CC(C)C(O)C(C)C,-1.22,116.20399999999998
+esol,Napthalene,c1ccc2ccccc2c1,-3.6,128.17399999999995
+esol,N-Ethylaniline,CCNc1ccccc1,-1.7,121.18299999999995
+esol,Phenytoin,O=C1NC(=O)C(c2ccccc2)(c2ccccc2)N1,-4.097,252.27300000000002
+esol,"7,12-Dimethylbenz(a)anthracene",Cc1c2ccccc2c(C)c2c1ccc1ccccc12,-7.02,256.348
+esol,Dialifor,CCOP(=S)(OCC)SC(CCl)N1C(=O)c2ccccc2C1=O,-6.34,393.85400000000016
+esol,Methoxychlor,COc1ccc(C(c2ccc(OC)cc2)C(Cl)(Cl)Cl)cc1,-6.89,345.6529999999999
+esol,TEFLUBENZURON,O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(F)c(Cl)c1F,-7.28,381.1120000000001
+esol,3-Pentanoyloxymethylphenytoin,CCCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-4.678,366.41700000000003
+esol,Monuron,CN(C)C(=O)Nc1ccc(Cl)cc1,-2.89,198.653
+esol,Flutriafol,OC(Cn1cncn1)(c1ccc(F)cc1)c1ccccc1F,-3.37,301.296
+esol,triamcinolone diacetate,CC(=O)OCC(=O)C1(O)C(OC(C)=O)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,-4.13,478.51300000000026
+esol,1-Bromobutane,CCCCBr,-2.37,137.01999999999998
+esol,"1,2,4,5-Tetrabromobenzene",Brc1cc(Br)c(Br)cc1Br,-6.98,393.69800000000004
+esol,4-Methyl-2-pentanone,CC(=O)CC(C)C,-0.74,100.16099999999999
+esol,cycloate,CCSC(=O)N(CC)C1CCCCC1,-3.4,215.36199999999994
+esol,4-Chloroanisole,COc1ccc(Cl)cc1,-2.78,142.585
+esol,Deltamethrin,CC1(C)C(C=C(Br)Br)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,-8.402000000000001,505.20600000000024
+esol,Talbutal,C=CCC1(C(C)CC)C(=O)NC(=O)NC1=O,-2.016,224.26
+esol,Fenitrothion,COP(=S)(OC)Oc1ccc([N+](=O)[O-])c(C)c1,-4.04,277.238
+esol,1-Iodonapthalene,Ic1cccc2ccccc12,-4.55,254.07000000000002
+esol,Ethanethiol,CCS,-0.6,62.137
+esol,"1,1,2-Trichloroethane",ClCC(Cl)Cl,-1.48,133.405
+esol,Pyrolan,Cc1cc(OC(=O)N(C)C)n(-c2ccccc2)n1,-2.09,245.282
+esol,o-Hydroxybenzamide,NC(=O)c1ccccc1O,-1.82,137.13799999999998
+esol,o-Nitrotoluene,Cc1ccccc1[N+](=O)[O-],-2.33,137.138
+esol,"5,5-Diisopropylbarbital",CC(C)C1(C(C)C)C(=O)NC(=O)NC1=O,-2.766,212.249
+esol,2-Ethyltoluene,CCc1ccccc1C,-3.21,120.19499999999996
+esol,1-Chloroheptane,CCCCCCCCl,-4.0,134.65
+esol,Barbital,CCC1(CC)C(=O)NC(=O)NC1=O,-2.4,184.19499999999996
+esol,Bibenzyl ,c1ccc(CCc2ccccc2)cc1,-4.62,182.266
+esol,"1,1,2,2-Tetrachloroethane",ClC(Cl)C(Cl)Cl,-1.74,167.85
+esol,RTI 23,CCN1c2cc(OC)cc(C)c2NC(=O)c2cccnc21,-5.153,283.331
+esol,2-Methylphenanthrene,Cc1ccc2c(ccc3ccccc32)c1,-5.84,192.261
+esol,dibutylphthalate,CCCCOC(=O)c1ccccc1C(=O)OCCCC,-4.4,278.348
+esol,tetrachloroguaiacol,COc1c(O)c(Cl)c(Cl)c(Cl)c1Cl,-4.02,261.919
+esol,Dimecron,CCN(CC)C(=O)C(Cl)=CCOP(=O)(OC)OC,0.523,299.6909999999999
+esol,Equilin,CC12CCC3C(=CCc4cc(O)ccc43)C1CCC2=O,-5.282,268.356
+esol,Chlorimuron-ethyl (ph 7),CCOC(=O)c1ccccc1S(=O)(=O)NN(C=O)c1nc(Cl)cc(OC)n1,-4.5760000000000005,414.82700000000017
+esol,p-Nitroanisole,COc1ccc([N+](=O)[O-])cc1,-2.41,153.13699999999997
+esol,1-Chlorohexane,CCCCCCCl,-3.12,120.623
+esol,"2,2',3,3',4,4',5,5'-PCB",Clc1cc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c(Cl)c1Cl,-9.16,429.77200000000016
+esol,Raffinose,OCC1OC(OCC2OC(OC3(CO)OC(CO)C(O)C3O)C(O)C(O)C2O)C(O)C(O)C1O,-0.41,504.43800000000005
+esol,hexacosane,CCCCCCCCCCCCCCCCCCCCCCCCCC,-8.334,366.7180000000002
+esol,RTI 5,CCN1c2ccccc2N(C)C(=O)c2cccnc21,-3.324,253.30499999999995
+esol,"1,1-Dichloroethane",CC(Cl)Cl,-1.29,98.96000000000001
+esol,Sulfanilamide,Nc1ccc(S(N)(=O)=O)cc1,-1.34,172.20899999999997
+esol,Isopropalin,CCCN(CCC)c1c([N+](=O)[O-])cc(C(C)C)cc1[N+](=O)[O-],-6.49,309.36600000000004
+esol,Lindane,ClC1C(Cl)C(Cl)C(Cl)C(Cl)C1Cl,-4.64,290.832
+esol,Isofenphos,CCOP(=S)(NC(C)C)Oc1ccccc1C(=O)OC(C)C,-4.194,345.4010000000002
+esol,"1,2,3-Trichlorobenzene",Clc1cccc(Cl)c1Cl,-4.0,181.44899999999998
+esol,Tetrachloromethane,ClC(Cl)(Cl)Cl,-2.31,153.823
+esol,"3,4-Dichloronitrobenzene",O=[N+]([O-])c1ccc(Cl)c(Cl)c1,-3.2,192.001
+esol,Cyclooctanol,OC1CCCCCCC1,-1.29,128.215
+esol,17a-Methyltestosterone,CC12CCC(=O)C=C1CCC1C2CCC2(C)C1CCC2(C)O,-3.999,302.4580000000001
+esol,Dulcin,CCOc1ccc(NC(N)=O)cc1,-2.17,180.20699999999997
+esol,"trans-1,4-Dimethylcyclohexane",CC1CCC(C)CC1,-4.47,112.216
+esol,"1,7-phenantroline",c1cnc2c(c1)ccc1ncccc12,-2.68,180.20999999999998
+esol,Methyl t-butyl ether ,COC(C)(C)C,-0.24,88.14999999999999
+esol,Anethole,CC=Cc1ccc(OC)cc1,-3.13,148.20499999999998
+esol,1-Hexadecanol,CCCCCCCCCCCCCCCCO,-7.0,242.44699999999992
+esol,uracil,O=c1cc[nH]c(=O)[nH]1,-1.4880000000000002,112.088
+esol,adenine,Nc1ncnc2nc[nH]c12,-2.12,135.13
+esol,"2,2',3,4,5-PCB",Clc1cc(Cl)c(-c2cccc(Cl)c2Cl)cc1Cl,-7.21,326.437
+esol,Ancymidol,COc1ccc(C(O)(c2cncnc2)C2CC2)cc1,-2.596,256.30499999999995
+esol,Benzo(b)fluoranthene,c1ccc2c(c1)-c1cccc3c1c-2cc1ccccc13,-8.23,252.31599999999997
+esol,Carbanilide,O=C(Nc1ccccc1)Nc1ccccc1,-3.15,212.25199999999998
+esol,phenobarbital,CCC1(c2ccccc2)C(=O)NC(=O)NC1=O,-2.322,232.239
+esol,"2',3,4-PCB",Clc1ccc(-c2cccc(Cl)c2Cl)cc1,-6.29,257.547
+esol,Isoproturon,CC(C)c1ccc(NC(=O)N(C)C)cc1,-3.536,206.289
+esol,Azintamide,CCN(CC)C(=O)CSc1ccc(Cl)nn1,-1.716,259.762
+esol,"2,2-Dimethyl-1-butanol",CCC(C)(C)CO,-1.04,102.17699999999998
+esol,Ethyl pentanoate,CCCOC(=O)CCC,-1.75,130.18699999999998
+esol,"2,4,6-Trinitrotoluene",Cc1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-],-3.22,227.13199999999998
+esol,Bensulide,CC(C)OP(=S)(OC(C)C)SCCNS(=O)(=O)c1ccccc1,-4.2,397.52400000000006
+esol,Cycloheptane,C1CCCCCC1,-3.51,98.18900000000001
+esol,Propyl formate,CCCOC=O,-0.49,88.10599999999998
+esol,2-Isopropyltoluene,Cc1ccccc1C(C)C,-3.76,134.22199999999995
+esol,m-Chloroaniline,Nc1cccc(Cl)c1,-1.37,127.574
+esol,"2,4-Dimethylpentane",CC(C)CC(C)C,-4.26,100.20499999999998
+esol,Dibenzofurane,c1ccc2c(c1)oc1ccccc12,-4.6,168.195
+esol,ethofumesate,CCOC1Oc2ccc(OS(C)(=O)=O)cc2C1(C)C,-3.42,286.34900000000005
+esol,Fluometuron,CN(C)C(=O)Nc1cccc(C(F)(F)F)c1,-3.43,232.20499999999996
+esol,Acridine,c1ccc2nc3ccccc3cc2c1,-3.67,179.22199999999998
+esol,Cortisone,CC12CCC(=O)C=C1CCC1C2C(=O)CC2(C)C1CCC2(O)C(=O)CO,-3.11,360.45000000000016
+esol,glucose,OCC1OC(O)C(O)C(O)C1O,0.74,180.156
+esol,3-Methylphenol,Cc1cccc(O)c1,-0.68,108.13999999999999
+esol,Indapamide,CC1Cc2ccccc2N1NC(=O)c1ccc(Cl)c(S(N)(=O)=O)c1,-3.5860000000000003,365.84200000000004
+esol,Lovastatin,CCC(C)C(=O)OC1CC(C)C=C2C=CC(C)C(CCC3CC(O)CC(=O)O3)C21,-6.005,404.54700000000025
+esol,"1,4-Dinitrobenzene",O=[N+]([O-])c1ccc([N+](=O)[O-])cc1,-3.39,168.10799999999995
+esol,Reposal,CCC1(C2=CCC3CCC2C3)C(=O)NC(=O)NC1=O,-2.696,262.30899999999997
+esol,Ethyl decanoate,CCCCCCCCCC(=O)OCC,-4.1,200.32199999999997
+esol,Fenuron,CN(C)C(=O)Nc1ccccc1,-1.6,164.208
+esol,Ethyl propyl ether,CCCOCC,-0.66,88.14999999999999
+esol,2-Propanol,CC(C)O,0.43,60.096000000000004
+esol,2-Methylnapthalene,Cc1ccc2ccccc2c1,-3.77,142.201
+esol,Chlorodibromethane,ClC(Br)Br,-1.9,208.28
+esol,Hexestrol,CCC(c1ccc(O)cc1)C(CC)c1ccc(O)cc1,-4.43,270.372
+esol,Malathion,CCOC(=O)CC(SP(=S)(OC)OC)C(=O)OCC,-3.37,330.3640000000001
+esol,Benzylchloride,ClCc1ccccc1,-2.39,126.58599999999996
+esol,t-Crotonaldehyde,C/C=C/C=O,0.32,70.09100000000001
+esol,Chlorbromuron,CON(C)C(=O)Nc1ccc(Br)c(Cl)c1,-3.924,293.548
+esol,"9,10-Dimethylanthracene",Cc1c2ccccc2c(C)c2ccccc12,-6.57,206.28799999999998
+esol,Methyl hexanoate,CCCCCC(=O)OC,-1.87,130.18699999999998
+esol,Dimefuron,CN(C)C(=O)Nc1ccc(-n2nc(C(C)(C)C)oc2=O)c(Cl)c1,-4.328,338.79500000000013
+esol,p-Fluoroacetanilide,CC(=O)Nc1ccc(F)cc1,-1.78,153.156
+esol,alachlor,CCc1cccc(CC)c1N(COC)C(=O)CCl,-3.26,269.77199999999993
+esol,Cyclohexene,C1=CCCCC1,-2.59,82.146
+esol,Hydrocortisone ,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C)C1CCC2(O)C(=O)CO,-3.09,362.4660000000002
+esol,Pyrimidine,c1cncnc1,1.1,80.08999999999999
+esol,p-Chloronitrobenzene,O=[N+]([O-])c1ccc(Cl)cc1,-2.92,157.55599999999998
+esol,Methyl propionate,CCC(=O)OC,-0.14,88.106
+esol,o-Chloronitrobenzene,O=[N+]([O-])c1ccccc1Cl,-2.55,157.55599999999998
+esol,Neburon,CCCCN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,-4.77,275.179
+esol,Buthidazole,CN1CC(O)N(c2nnc(C(C)(C)C)s2)C1=O,-1.877,256.33099999999996
+esol,Nitrobenzene,O=[N+]([O-])c1ccccc1,-1.8,123.11099999999996
+esol,Iodobenzene,Ic1ccccc1,-3.01,204.01000000000002
+esol,Metolazone,Cc1ccccc1N1C(=O)c2cc(S(N)(=O)=O)c(Cl)cc2NC1C,-3.78,365.8420000000001
+esol,Methocarbamol,COc1ccccc1OCC(O)COC(N)=O,-0.985,241.24299999999994
+esol,butachlor,CCCCOCN(C(=O)CCl)c1c(CC)cccc1CC,-4.19,311.85300000000007
+esol,"2,3-Dichlorophenol",Oc1cccc(Cl)c1Cl,-1.3,163.003
+esol,Propyl butyrate,CCCC(=O)OC,-1.92,102.13299999999998
+esol,Propanil,CCC(=O)Nc1ccc(Cl)c(Cl)c1,-3.0,218.08299999999997
+esol,Triamterene,Nc1nc(N)c2nc(-c3ccccc3)c(N)nc2n1,-2.404,253.26900000000003
+esol,Ethyl hexanoate,CCCCCC(=O)OCC,-2.35,144.21399999999997
+esol,chloralose,OCC(O)C1OC2OC(C(Cl)(Cl)Cl)OC2C1O,-1.84,309.529
+esol,Amitraz,Cc1ccc(N=CN(C)C=Nc2ccc(C)cc2C)c(C)c1,-5.47,293.41400000000004
+esol,Prometon,COc1nc(NC(C)C)nc(NC(C)C)n1,-2.478,225.296
+esol,1-Octene ,C=CCCCCCC,-4.44,112.216
+esol,p-Methylaniline ,Cc1ccc(N)cc1,-1.21,107.156
+esol,aminothiazole,Nc1nccs1,-0.36,100.14599999999999
+esol,Metolcarb,CNC(=O)Oc1ccccc1,-1.803,151.165
+esol,3-Hexanol,CCCC(O)CC,-0.8,102.17699999999999
+esol,9-anthrol,Oc1c2ccccc2cc2ccccc12,-4.73,194.23299999999998
+esol,2-Methylanthracene,Cc1ccc2cc3ccccc3cc2c1,-6.96,192.261
+esol,"1,2,3-Trimethylbenzene ",Cc1cccc(C)c1C,-3.2,120.195
+esol,Aminocarb,CNC(=O)Oc1ccc(N(C)C)c(C)c1,-2.36,208.26099999999997
+esol,2-Nonanol,CCCCCCCC(C)O,-2.74,144.258
+esol,Methyldymron,CN(C(=O)NC(C)(C)c1ccccc1)c1ccccc1,-3.35,268.36
+esol,3-Hexanone,CCCC(=O)CC,-0.83,100.16099999999999
+esol,bromoxynil,N#Cc1cc(Br)c(O)c(Br)c1,-3.33,276.91499999999996
+esol,"3,4-PCB",Clc1ccc(-c2ccccc2)cc1Cl,-6.39,223.102
+esol,Mefenacet,CN(C(=O)COc1nc2ccccc2s1)c1ccccc1,-4.873,298.367
+esol,5-hydroxyquinoline,Oc1cccc2ncccc12,-2.54,145.161
+esol,Carboxin,CC1=C(C(=O)Nc2ccccc2)SCCO1,-3.14,235.30800000000002
+esol,Ethoxyzolamide,CCOc1ccc2nc(S(N)(=O)=O)sc2c1,-3.81,258.324
+esol,Pentachlorophenol,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,-4.28,266.33799999999997
+esol,Bromochloromethane,ClCBr,-0.89,129.384
+esol,metharbital,CCC1(CC)C(=O)NC(=O)N(C)C1=O,-2.23,198.22199999999998
+esol,deoxycorticosterone acetate,CC(=O)OCC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,-4.63,372.5050000000002
+esol,benzylurea,NC(=O)NCc1ccccc1,-0.95,150.18099999999998
+esol,Chlortoluron,Cc1ccc(NC(=O)N(C)C)cc1Cl,-3.483,212.67999999999998
+esol,Linuron,CON(C)C(=O)Nc1ccc(Cl)c(Cl)c1,-3.592,249.09699999999998
+esol,Cycloheptanol,OC1CCCCCC1,-0.88,114.188
+esol,Thiamphenicol,CS(=O)(=O)c1ccc(C(O)C(CO)NC(=O)C(Cl)Cl)cc1,-2.154,356.2270000000001
+esol,thiopental,CCCC(C)C1(CC)C(=O)NC(=S)NC1=O,-3.36,242.34400000000002
+esol,acetazolamide,CC(=O)Nc1nnc(S(N)(=O)=O)s1,-2.36,222.251
+esol,p-Nitrophenol,O=[N+]([O-])c1ccc(O)cc1,-0.74,139.10999999999999
+esol,Aldrin,ClC1=C(Cl)C2(Cl)C3C4C=CC(C4)C3C1(Cl)C2(Cl)Cl,-6.307,364.914
+esol,Tetrahydrofurane ,C1CCOC1,0.49,72.107
+esol,o-Nitroaniline,Nc1ccccc1[N+](=O)[O-],-1.96,138.126
+esol,"2,2',3,3'-PCB",Clc1cccc(-c2cccc(Cl)c2Cl)c1Cl,-7.28,291.99199999999996
+esol,phenylbutazone,CCCCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,-3.81,308.38100000000003
+esol,"2,6-Dinitrotoluene",Cc1c([N+](=O)[O-])cccc1[N+](=O)[O-],-3.0,182.135
+esol,Progesterone,CC(=O)C1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,-4.42,314.46900000000005
+esol,Chlorazine,CCN(CC)c1nc(Cl)nc(N(CC)CC)n1,-4.4110000000000005,257.76899999999995
+esol,captafol,O=C1C2CC=CCC2C(=O)N1SC(Cl)(Cl)C(Cl)Cl,-5.4,349.06600000000014
+esol,"1,2,4-tribromobenzene",Brc1ccc(Br)c(Br)c1,-4.5,314.802
+esol,Oxazepam,O=C1Nc2ccc(Cl)cc2C(c2ccccc2)=NC1O,-3.952,286.718
+esol,Secobarbital,C=CCC1(C(C)CCC)C(=O)NC(=O)NC1=O,-2.356,238.28699999999995
+esol,Carvacrol,Cc1ccc(C(C)C)cc1O,-2.08,150.22099999999998
+esol,rhodanine,O=C1CSC(=S)N1,-1.77,133.197
+esol,Morin,O=c1c(O)c(-c2ccc(O)cc2O)oc2cc(O)cc(O)c12,-3.083,302.23800000000006
+esol,Kepone,O=C1C2(Cl)C3(Cl)C4(Cl)C(Cl)(Cl)C5(Cl)C3(Cl)C1(Cl)C5(Cl)C24Cl,-5.259,490.6390000000001
+esol,Disulfiram,CCN(CC)C(=S)SSC(=S)N(CC)CC,-4.86,296.5520000000001
+esol,Cyclohexane,C1CCCCC1,-3.1,84.162
+esol,Dienochlor,ClC1=C(Cl)C(Cl)(C2(Cl)C(Cl)=C(Cl)C(Cl)=C2Cl)C(Cl)=C1Cl,-7.278,474.64
+esol,chlordimeform,Cc1cc(Cl)ccc1N=CN(C)C,-2.86,196.68099999999998
+esol,Equilenin,CC12CCc3c(ccc4cc(O)ccc34)C1CCC2=O,-5.24,266.34
+esol,1-Octanol,CCCCCCCCO,-2.39,130.23100000000002
+esol,Diethyl sulfide,CCSCC,-1.34,90.191
+esol,"1,2-Dichloroethane",ClCCCl,-1.06,98.96000000000001
+esol,2-Chloro-2-methylbutane,CCC(C)(C)Cl,-2.51,106.59599999999999
+esol,1-Chloro-2-bromoethane,ClCCBr,-1.32,143.411
+esol,p-Nitroaniline,Nc1ccc([N+](=O)[O-])cc1,-2.37,138.126
+esol,Lactose,OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O,-0.244,342.297
+esol,RTI 2,CCN1C(=O)c2cccnc2N(CC)c2ncccc21,-2.86,268.32
+esol,Chlorobenzene,Clc1ccccc1,-2.38,112.55899999999997
+esol,1-Nonene ,C=CCCCCCCC,-5.05,126.243
+esol,p-Bromoiodobenzene,Brc1ccc(I)cc1,-4.56,282.90599999999995
+esol,3-Methyl-3-pentanol,CCC(C)(O)CC,-0.36,102.17699999999998
+esol,Pentylbenzene,CCCCCc1ccccc1,-4.64,148.249
+esol,allantoin,NC(=O)NC1NC(=O)NC1=O,-1.6,158.117
+esol,Glafenine,O=C(OCC(O)CO)c1ccccc1Nc1ccnc2cc(Cl)ccc12,-4.571000000000001,372.80800000000016
+esol,DDD,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)Cl)cc1,-7.2,320.04600000000005
+esol,testosterone acetate,CC(=O)OC1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,-5.184,330.4680000000001
+esol,1-Chloronapthalene,Clc1cccc2ccccc12,-3.93,162.61899999999997
+esol,RTI 19,CCN1c2ccccc2C(=O)N(C)c2ccccc21,-4.749,252.31699999999995
+esol,2-Hexanol,CCCCC(C)O,-0.89,102.17699999999998
+esol,Propylcyclopentane,CCCC1CCCC1,-4.74,112.21600000000001
+esol,Etomidate,CCOC(=O)c1cncn1C(C)c1ccccc1,-4.735,244.294
+esol,"3,4-Dichlorophenol",Oc1ccc(Cl)c(Cl)c1,-1.25,163.00300000000001
+esol,Cypermethrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,-8.017000000000001,416.30400000000014
+esol,Benzoxazole,c1ccc2ocnc2c1,-1.16,119.12299999999998
+esol,1-Pentanol,CCCCCO,-0.6,88.14999999999999
+esol,"N,N-Diethylaniline",CCN(CC)c1ccccc1,-3.03,149.237
+esol,"1,3-Difluorobenzene",Fc1cccc(F)c1,-2.0,114.094
+esol,3-chloropropionitrile,N#CCCCl,-0.29,89.525
+esol,t-Pentylbenzene,CC(C)(C)Cc1ccccc1,-4.15,148.249
+esol,o-Chloroiodobenzene,Clc1ccccc1I,-3.54,238.45499999999998
+esol,Benzotriazole,c1ccc2[nH]nnc2c1,-0.78,119.127
+esol,Carbofuran,CNC(=O)Oc1cccc2c1OC(C)(C)C2,-2.8,221.25599999999994
+esol,"2,6-Dimethylphenol",Cc1cccc(C)c1O,-1.29,122.16699999999999
+esol,3-Methyl-2-butanol,CC(C)C(C)O,-0.18,88.14999999999999
+esol,benzhydrol,OC(c1ccccc1)c1ccccc1,-2.55,184.238
+esol,Methyl decanoate,CCCCCCCCCC(=O)OC,-4.69,186.295
+esol,Dicapthon,COP(=S)(OC)Oc1ccc([N+](=O)[O-])cc1Cl,-4.31,297.656
+esol,1-Bromo-2-methylpropane,CC(C)CBr,-2.43,137.01999999999998
+esol,Iodoethane,CCI,-1.6,155.966
+esol,Pirimicarb,Cc1nc(N(C)C)nc(OC(=O)N(C)C)c1C,-1.95,238.29099999999997
+esol,1-Bromohexane,CCCCCCBr,-3.81,165.074
+esol,2-Methylpentane,CCCC(C)C,-3.74,86.178
+esol,Tetrafluthrin,Cc1c(F)c(F)c(COC(=O)C2C(C=C(Cl)C(F)(F)F)C2(C)C)c(F)c1F,-7.321000000000001,418.7360000000001
+esol,Metolachlor,CCc1cccc(C)c1N(C(=O)CCl)C(C)COC,-2.73,283.7989999999999
+esol,nifuroxime,O=[N+]([O-])c1ccc(C=NO)o1,-2.19,156.09699999999998
+esol,Fluvalinate,CC(C)C(Nc1ccc(C(F)(F)F)cc1Cl)C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,-8.003,502.9200000000002
+esol,Amitrole,Nc1nc[nH]n1,0.522,84.082
+esol,Tribromomethane,BrC(Br)Br,-1.91,252.731
+esol,Trichlorfon,COP(=O)(OC)C(O)C(Cl)(Cl)Cl,-0.22,257.437
+esol,Phosalone,CCOP(=S)(OCC)SCn1c(=O)oc2cc(Cl)ccc21,-5.233,367.8160000000001
+esol,Phenylmethanol,OCc1ccccc1,-0.4,108.13999999999997
+esol,Coumatetralyl,O=c1oc2ccccc2c(O)c1C1CCCc2ccccc21,-2.84,292.33400000000006
+esol,4-Bromophenol,Oc1ccc(Br)cc1,-1.09,173.00900000000001
+esol,2-Bromopropane,CC(C)Br,-1.59,122.993
+esol,"2,2,4-Trimethylpentane",CC(C)CC(C)(C)C,-4.74,114.23199999999999
+esol,"1,3,5-Trinitrobenzene",O=[N+]([O-])c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1,-2.89,213.10499999999996
+esol,Nimetazepam,CN1C(=O)CN=C(c2ccccc2)c2cc([N+](=O)[O-])ccc21,-3.796,295.29800000000006
+esol,Propane,CCC,-1.94,44.096999999999994
+esol,Minoxidil,Nc1cc(N2CCCCC2)nc(N)[n+]1[O-],-1.989,209.25299999999996
+esol,1-aminoacridine,Nc1cccc2nc3ccccc3cc12,-4.22,194.23700000000002
+esol,Benzo(k)fluoranthene,c1ccc2cc3c(cc2c1)-c1cccc2cccc-3c12,-8.49,252.31599999999997
+esol,Dicofol,OC(c1ccc(Cl)cc1)(c1ccc(Cl)cc1)C(Cl)(Cl)Cl,-5.666,370.49
+esol,Acenapthene,c1cc2c3c(cccc3c1)CC2,-4.63,154.21199999999996
+esol,"1,4-Dibromobenzene",Brc1ccc(Br)cc1,-4.07,235.90599999999998
+esol,Methazole,Cn1c(=O)on(-c2ccc(Cl)c(Cl)c2)c1=O,-2.82,261.064
+esol,p-Phenylphenol,Oc1ccc(-c2ccccc2)cc1,-3.48,170.211
+esol,pyracarbolid,CC1=C(C(=O)Nc2ccccc2)CCCO1,-2.56,217.26800000000003
+esol,Ethyl vinyl ether,C=COCC,-0.85,72.10700000000001
+esol,1-Butyne,C#CCC,-1.24,54.09199999999999
+esol,4-methoxypteridine,COc1ncnc2nccnc12,-1.11,162.15200000000002
+esol,3-Methyl-3-heptanol,CCCCC(C)(O)CC,-1.6,130.23099999999997
+esol,"1,4-Dichlorobenzene",Clc1ccc(Cl)cc1,-3.27,147.00400000000002
+esol,3-Ethanoyloxymethylphenytoin,CC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-4.47,324.33600000000007
+esol,"Sparsomycin (3,8mg/ml)",CSCS(=O)CC(CO)NC(=O)C=Cc1c(C)[nH]c(=O)[nH]c1=O,-1.981,361.4450000000001
+esol,3-methylindole,Cc1c[nH]c2ccccc12,-2.42,131.17799999999997
+esol,2-methoxypteridine,COc1ncc2nccnc2n1,-1.11,162.152
+esol,Dioxacarb,CNC(=O)Oc1ccccc1C1OCCO1,-1.57,223.22799999999995
+esol,isocarbamid,CC(C)CNC(=O)N1CCNC1=O,-2.15,185.22699999999998
+esol,Acetonitrile,CC#N,0.26,41.053
+esol,Fenoxycarb,CCOC(=O)NCCOc1ccc(Oc2ccccc2)cc1,-4.7,301.34200000000004
+esol,acetyl sulfisoxazole,CC(=O)N(c1onc(C)c1C)S(=O)c1ccc(N)cc1,-3.59,293.34800000000007
+esol,"1,1,1,2-Tetrachloroethane",ClCC(Cl)(Cl)Cl,-2.18,167.85
+esol,1-Butanol,CCCCO,0.0,74.12299999999999
+esol,Siduron,CC1CCCCC1NC(=O)Nc1ccccc1,-4.11,232.32700000000003
+esol,"1,3,5-Trichlorobenzene",Clc1cc(Cl)cc(Cl)c1,-4.48,181.449
+esol,Furfural,O=Cc1ccco1,-0.1,96.08499999999998
+esol,3-Methylbutan-1-ol,CC(C)CCO,-0.51,88.14999999999999
+esol,piperonal,O=Cc1ccc2c(c1)OCO2,-1.63,150.13299999999998
+esol,2-Methylpropene,C=C(C)C,-2.33,56.108000000000004
+esol,Benzaldehyde,O=Cc1ccccc1,-1.19,106.12399999999997
+esol,"2,3-Dimethyl-1,3-Butadiene",C=C(C)C(=C)C,-2.4,82.146
+esol,Benfuracarb,CCOC(=O)CCN(SN(C)C(=O)Oc1cccc2c1OC(C)(C)C2)C(C)C,-4.71,410.53600000000023
+esol,RTI 10,CN1C(=O)c2cccnc2Oc2ccccc21,-3.672,226.235
+esol,Fluorene ,c1ccc2c(c1)Cc1ccccc1-2,-5.0,166.22299999999998
+esol,Methylcyclohexane ,CC1CCCCC1,-3.85,98.18900000000001
+esol,sulfaguanidine,N=C(N)NS(=O)(=O)c1ccc(N)cc1,-1.99,214.25
+esol,Methylparaben,COC(=O)c1ccc(O)cc1,-1.827,152.149
+esol,2-Methyltetrahydrofurane,CC1CCCO1,0.11,86.134
+esol,Santonin,CC1=C2C3OC(=O)C(C)C3CCC2(C)C=CC1=O,-3.09,246.30599999999995
+esol,Salicin,OCc1ccccc1OC1OC(CO)C(O)C(O)C1O,-0.85,286.28
+esol,1-Iodopropane,CCCI,-2.29,169.993
+esol,Ametryn,CCNc1nc(NC(C)C)nc(SC)n1,-3.04,227.337
+esol,1-Propanol,CCCO,0.62,60.096
+esol,Hydroxyprogesterone-17a,CC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,-3.817,330.4680000000001
+esol,2-Pentanol,CCCC(C)O,-0.29,88.14999999999999
+esol,benzoin,O=C(c1ccccc1)C(O)c1ccccc1,-2.85,212.248
+esol,"2,4-Dimethylphenol",Cc1ccc(O)c(C)c1,-1.19,122.16699999999999
+esol,m-Chloronitrobenzene ,O=[N+]([O-])c1cccc(Cl)c1,-2.77,157.55599999999998
+esol,ampyrone,Cc1c(N)c(=O)n(-c2ccccc2)n1C,-0.624,203.245
+esol,"2,2',4,5'-PCB",Clc1ccc(-c2cc(Cl)ccc2Cl)c(Cl)c1,-6.57,291.99199999999996
+esol,"Hexachloro-1,3-butadiene",ClC(Cl)=C(Cl)C(Cl)=C(Cl)Cl,-4.92,260.762
+esol,Terbutryn,CCNc1nc(NC(C)(C)C)nc(SC)n1,-4.0,241.364
+esol,3-Methyl-2-pentanol,CCC(C)CCO,-0.71,102.17699999999999
+esol,2-methylpteridine,Cc1ncc2nccnc2n1,-0.12,146.153
+esol,Danazol,C#CC1(O)CCC2C3CCC4=Cc5oncc5CC4(C)C3CCC21C,-5.507000000000001,337.4630000000001
+esol,1-Iodobutane,CCCCI,-2.96,184.01999999999998
+esol,"Digoxin (L1=41,8mg/mL, L2=68,2mg/mL, Z=40,1mg/mL)",CC1OC(OC2C(O)CC(OC3C(O)CC(OC4CCC5(C)C(CCC6C5CC(O)C5(C)C(C7=CC(=O)OC7)CCC65O)C4)OC3C)OC2C)CC(O)C1O,-4.081,780.9490000000001
+esol,Benzyltrifluoride,FC(F)(F)c1ccccc1,-2.51,146.111
+esol,Dihexyl phthalate,CCCCCCOC(=O)c1ccccc1C(=O)OCCCCCC,-6.144,334.45600000000024
+esol,Dibenzothiophene,c1ccc2c(c1)sc1ccccc12,-4.38,184.263
+esol,"2,3',4,4'-PCB",Clc1ccc(-c2ccc(Cl)c(Cl)c2Cl)c(Cl)c1,-7.8,326.437
+esol,"2,2',3,3',4,4'-PCB",Clc1ccc(-c2ccc(Cl)c(Cl)c2Cl)c(Cl)c1Cl,-8.01,360.88200000000006
+esol,Warfarin,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,-3.893,308.3330000000001
+esol,hydrobenzoin,OC(c1ccccc1)C(O)c1ccccc1,-1.93,214.264
+esol,Dimethyl phthalate,COC(=O)c1ccccc1C(=O)OC,-1.66,194.18599999999995
+esol,Ethyl octanoate,CCCCCCCC(=O)OCC,-3.39,172.26799999999997
+esol,Diethyldisulfide,CCSSCC,-2.42,122.258
+esol,"1,2-Diethoxyethane ",CCOCCOCC,-0.77,118.176
+esol,"1,2,4,5-Tetrachlorobenzene",Clc1cc(Cl)c(Cl)cc1Cl,-5.56,215.894
+esol,p-benzidine,Nc1ccc(-c2ccc(N)cc2)cc1,-2.7,184.242
+esol,1-Heptene,C=CCCCCC,-3.73,98.189
+esol,Ethirimol,CCCCc1c(C)nc(NCC)[nH]c1=O,-3.028,209.29299999999998
+esol,Pentobarbital,CCCC(C)C1(CC)C(=O)NC(=O)NC1=O,-2.39,226.27599999999995
+esol,o-Chloroaniline,Nc1ccccc1Cl,-1.52,127.574
+esol,3-Chloroanisole,COc1cccc(Cl)c1,-2.78,142.58499999999998
+esol,Pebulate,CCCCN(CC)C(=O)SCCC,-3.53,203.35099999999997
+esol,Butyl acetate,CCCCOC=O,-1.37,102.13299999999998
+esol,Prednisolone,CC12C=CC(=O)C=C1CCC1C2C(O)CC2(C)C1CCC2(O)C(=O)CO,-3.18,360.4500000000002
+esol,Bromodichloromethane,ClC(Cl)Br,-1.54,163.82899999999998
+esol,adrenosterone,CC12CC(=O)C3C(CCC4=CC(=O)CCC43C)C1CCC2=O,-3.48,300.3980000000001
+esol,p-terphenyl,c1ccc(-c2ccc(-c3ccccc3)cc2)cc1,-7.11,230.31
+esol,p-Hydroxybenzaldehyde ,O=Cc1ccc(O)cc1,-0.96,122.12299999999998
+esol,Bromomethane,CBr,-0.79,94.939
+esol,Perfluidone,Cc1cc(S(=O)(=O)c2ccccc2)ccc1NS(=O)(=O)C(F)(F)F,-3.8,379.38100000000003
+esol,Coumachlor,CC(=O)CC(c1ccc(Cl)cc1)c1c(O)c2ccccc2oc1=O,-5.839,342.7780000000001
+esol,2-Ethylnaphthalene,CCc1ccc2ccccc2c1,-4.29,156.22799999999998
+esol,5-methylcytosine,Cc1c[nH]c(=O)nc1N,-1.4580000000000002,125.13099999999999
+esol,"2,3,4,5,6-PCB",Clc1c(Cl)c(Cl)c(-c2ccccc2)c(Cl)c1Cl,-7.92,326.437
+esol,benodanil,O=C(Nc1ccccc1)c1ccccc1I,-4.21,323.133
+esol,Riboflavin,Cc1cc2nc3c(=O)[nH]c(=O)nc-3n(CC(O)C(O)C(O)CO)c2cc1C,-3.685,376.36900000000014
+esol,o-Fluorobromobenzene,Fc1ccccc1Br,-2.7,175.0
+esol,"2,4-Dichlorophenol ",Oc1ccc(Cl)cc1Cl,-1.55,163.003
+esol,Permethrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OCc1cccc(Oc2ccccc2)c1,-6.291,391.2940000000001
+esol,piroxicam,CN1C(C(=O)Nc2ccccn2)=C(O)c2ccccc2S1(=O)=O,-4.16,331.353
+esol,3-Propanoyloxymethylphenytoin,CCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-4.907,338.36300000000006
+esol,Cyclopentane ,C1CCCC1,-2.64,70.135
+esol,o-Toluidine,Cc1ccccc1N,-2.21,107.156
+esol,Estragole,C=CCc1ccc(OC)cc1,-2.92,148.205
+esol,karbutilate,CN(C)C(=O)Nc1cccc(OC(=O)NC(C)(C)C)c1,-2.93,279.34
+esol,3-Methyl-1-Butene,C=CC(C)C,-2.73,70.135
+esol,2-Hydroxypyridine,Oc1ccccn1,1.02,95.101
+esol,Ethane,CC,-1.36,30.07
+esol,"1,2-Dichlorobenzene",Clc1ccccc1Cl,-3.05,147.00399999999996
+esol,mercaptobenzothiazole,Sc1nc2ccccc2s1,-3.18,167.25799999999998
+esol,"2,2',3,3',4,4',5,5',6,6'-PCB",Clc1c(Cl)c(Cl)c(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1Cl,-11.6,498.66200000000026
+esol,Methoxsalen,COc1c2occc2cc2ccc(=O)oc12,-3.664,216.19199999999995
+esol,Acetamide,CC(N)=O,1.58,59.068
+esol,1-Methylnaphthalene,Cc1cccc2ccccc12,-3.7,142.201
+esol,Napropamide,CCN(CC)C(=O)C(C)Oc1cccc2ccccc12,-3.57,271.36
+esol,"3,3-Dimethyl-2-butanol",CC(O)C(C)(C)C,-0.62,102.17699999999999
+esol,Methyl pentanoate,CCCC(=O)OCC,-1.36,116.15999999999998
+esol,Menadione,CC1=CC(=O)c2ccccc2C1=O,-3.03,172.18299999999996
+esol,Phenanthrene,c1ccc2c(c1)ccc1ccccc12,-5.26,178.23399999999998
+esol,"2,4-Dimethylpyridine",Cc1ccnc(C)c1,0.38,107.15599999999999
+esol,1-Nonanol,CCCCCCCCCO,-3.01,144.258
+esol,Dibromomethane,BrCBr,-1.17,173.83499999999998
+esol,Dexamethasone,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,-3.59,392.4670000000002
+esol,"2,6-Dimethylnaphthalene ",Cc1ccc2cc(C)ccc2c1,-4.89,156.228
+esol,Butylate,CCSC(=O)N(CC(C)C)CC(C)C,-3.68,217.378
+esol,nitroglycerin,O=[N+]([O-])OCC(CO[N+](=O)[O-])O[N+](=O)[O-],-2.22,227.08499999999998
+esol,m-Nitroaniline,Nc1cccc([N+](=O)[O-])c1,-2.19,138.126
+esol,1-Chlorobutane,CCCCCl,-2.03,92.56899999999999
+esol,triforine,O=CNC(N1C=CN(C(NC=O)C(Cl)(Cl)Cl)C=C1)C(Cl)(Cl)Cl,-4.19,430.9340000000001
+esol,Fluridone,Cn1cc(-c2ccccc2)c(=O)c(-c2cccc(C(F)(F)F)c2)c1,-4.445,329.32099999999997
+esol,6-aminochrysene,Nc1cc2c3ccccc3ccc2c2ccccc12,-6.2,243.309
+esol,Estrone,CC12CCC3c4ccc(O)cc4CCC3C1CCC2=O,-3.955,270.372
+esol,RTI 17,CCN1c2ccccc2N(C)C(=S)c2cccnc21,-4.706,269.373
+esol,"1,2-Propylene oxide",CC1CO1,-0.59,58.08
+esol,Nitrazepam,O=C1CN=C(c2ccccc2)c2cc([N+](=O)[O-])ccc2N1,-3.796,281.271
+esol,"1,3-diethylthiourea",CCNC(=S)NCC,-1.46,132.232
+esol,"2,3,5-Trichlorophenol",Oc1cc(Cl)cc(Cl)c1Cl,-2.67,197.44799999999998
+esol,Propyl propanoate,CCCCC(=O)OC,-1.34,116.15999999999998
+esol,Aniline ,Nc1ccccc1,-0.41,93.12899999999999
+esol,"1,5-Dimethlnapthalene",Cc1cccc2c(C)cccc12,-4.678999999999999,156.228
+esol,hydrochlorothiazide,NS(=O)(=O)c1cc2c(cc1Cl)NCNS2(=O)=O,-2.63,297.745
+esol,Acenapthylene,C1=Cc2cccc3cccc1c23,-3.96,152.19599999999994
+esol,Ethyl butyrate,CCCCCOC(=O)CC,-1.28,144.21399999999997
+esol,Atratone,CCNc1nc(NC(C)C)nc(OC)n1,-2.084,211.26899999999998
+esol,Benzo(a)pyrene,c1ccc2c(c1)cc1ccc3cccc4ccc2c1c34,-8.699,252.31599999999997
+esol,Bromoethane,CCBr,-1.09,108.966
+esol,3-Hexyne,CCC#CCC,-1.99,82.14599999999999
+esol,Digitoxin,CC1OC(OC2C(O)CC(OC3C(O)CC(OC4CCC5(C)C(CCC6C5CCC5(C)C(C7=CC(=O)OC7)CCC65O)C4)OC3C)OC2C)CC(O)C1O,-5.292999999999999,764.9499999999999
+esol,2-Methyl-1-Butene,C=C(C)CC,-2.73,70.13499999999999
+esol,8-quinolinol,Oc1cccc2cccnc12,-2.42,145.16099999999997
+esol,"1,2,3,4-Tetrahydronapthalene",c1ccc2c(c1)CCCC2,-4.37,132.20599999999996
+esol,phenolphthalein,O=C1OC(c2ccc(O)cc2)(c2ccc(O)cc2)c2ccccc21,-2.9,318.32800000000003
+esol,"1,3,5-Tribromobenzene",Brc1cc(Br)cc(Br)c1,-5.6,314.802
+esol,Ronnel,COP(=S)(OC)Oc1cc(Cl)c(Cl)cc1Cl,-5.72,321.549
+esol,methylthiouracil,Cc1cc(=O)[nH]c(=S)[nH]1,-2.436,142.18300000000002
+esol,Eugenol,C=CCc1ccc(O)c(OC)c1,-1.56,164.204
+esol,5-Allyl-5-isopropylbarbital,C=CCC1(C(C)C)C(=O)NC(=O)NC1=O,-1.7080000000000002,210.23299999999998
+esol,Pyrene,c1cc2ccc3cccc4ccc(c1)c2c34,-6.176,202.25599999999997
+esol,"1,1-Diethoxyethane ",CCOC(C)OCC,-0.43,118.176
+esol,Clomazone,CC1(C)CON(Cc2ccccc2Cl)C1=O,-2.338,239.702
+esol,2-Butoxyethanol,CCCCOCCO,-0.42,118.17599999999999
+esol,Quintozene,O=[N+]([O-])c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,-5.82,295.336
+esol,Flurochloridone,O=C1C(Cl)C(CCl)CN1c1cccc(C(F)(F)F)c1,-4.047,312.118
+esol,Quinoline,c1ccc2ncccc2c1,-1.3,129.16199999999998
+esol,methyl gallate,COC(=O)c1cc(O)c(O)c(O)c1,-1.24,184.147
+esol,fluconazole,OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F,-1.8,306.276
+esol,Chlorzoxazone,O=c1[nH]c2cc(Cl)ccc2o1,-2.8310000000000004,169.567
+esol,"2,2',3,4,4',5',6-PCB",Clc1ccc(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1,-7.92,395.3270000000001
+esol,alloxan,O=C1NC(=O)C(=O)C(=O)N1,-1.25,142.07
+esol,"1,3-Dichloropropane",ClCCCCl,-1.62,112.98700000000001
+esol,m-Fluorobromobenzene,Fc1cccc(Br)c1,-2.67,175.0
+esol,p-Chlorobromobenzene,Clc1ccc(Br)cc1,-3.63,191.45499999999998
+esol,"2,3-Dimethylbutane",CC(C)C(C)C,-3.65,86.178
+esol,1-Butene,C=CCC,-1.94,56.108
+esol,"2,2',3,4,5,5'-PCB",Clc1ccc(Cl)c(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c1,-7.68,360.88200000000006
+esol,cytosine,Nc1cc[nH]c(=O)n1,-1.155,111.104
+esol,"1,1,2-Trichlorotrifluoroethane",FC(F)(Cl)C(F)(Cl)Cl,-3.04,187.37500000000003
+esol,Propionitrile,CCC#N,0.28,55.07999999999999
+esol,"O,P'-DDD",Clc1ccc(C(c2ccccc2Cl)C(Cl)Cl)cc1,-6.51,320.04600000000005
+esol,o-Nitroanisole,COc1ccccc1[N+](=O)[O-],-1.96,153.13699999999997
+esol,Prasterone,CC12CCC3C(CC=C4CC(O)CCC43C)C1CCC2=O,-4.12,288.43100000000004
+esol,Procymidone,CC12CC1(C)C(=O)N(c1cc(Cl)cc(Cl)c1)C2=O,-4.8,284.142
+esol,Benzo[ghi]perylene,c1cc2ccc3ccc4ccc5cccc6c(c1)c2c3c4c56,-9.018,276.338
+esol,Dinoseb,CCC(C)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,-3.38,240.21499999999995
+esol,meconin,COC1=C(OC)C2C(=O)OCC2C=C1,-1.899,196.20199999999997
+esol,Glycerol,OCC(O)CO,1.12,92.09400000000001
+esol,Guaiacol,COc1ccccc1O,-1.96,124.13899999999997
+esol,chlorpyrifos,CCOP(=S)(OCC)Oc1nc(Cl)c(Cl)cc1Cl,-5.67,350.591
+esol,9-Methylanthracene,Cc1c2ccccc2cc2ccccc12,-5.89,192.261
+esol,Antipyrene,Cc1cc(=O)n(-c2ccccc2)n1C,0.715,188.23000000000002
+esol,Methyl butyl ether ,CCCCOC,-0.99,88.14999999999999
+esol,7-methylpteridine,Cc1cnc2cncnc2n1,-0.8540000000000001,146.153
+esol,simazine,CCNc1nc(Cl)nc(NCC)n1,-4.55,201.661
+esol,"N,N-Dimethylacetamide",CC(=O)N(C)C,1.11,87.12199999999999
+esol,Simetryn,CSc1nc(N(C)C)nc(N(C)C)n1,-2.676,213.31
+esol,Ethylene,C=C,-0.4,28.053999999999995
+esol,"3,3-Dimethyl-1-butanol",CC(C)(C)CCO,-0.5,102.17699999999999
+esol,5-Allyl-5-ethylbarbital,C=CCC1(CC)C(=O)NC(=O)NC1=O,-1.614,196.20599999999996
+esol,"2,3,4-Trichlorophenol",Oc1ccc(Cl)c(Cl)c1Cl,-2.67,197.448
+esol,Anisole,COc1ccccc1,-1.85,108.13999999999997
+esol,chloropropylate,CC(C)OC(=O)C(O)(c1ccc(Cl)cc1)c1cccc(Cl)c1,-4.53,339.21800000000013
+esol,aldosterone,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C=O)C(C(=O)CO)CCC12,-3.85,360.45000000000005
+esol,Difenoxuron,COc1ccc(Oc2ccc(NC(=O)N(C)C)cc2)cc1,-4.16,286.331
+esol,4-Ethyltoluene,CCc1ccc(C)cc1,-3.11,120.19499999999996
+esol,Diisopropylsulfide,CC(C)SC(C)C,-2.24,118.24499999999999
+esol,"1,3-Dinitrobenzene",O=[N+]([O-])c1cccc([N+](=O)[O-])c1,-2.29,168.10799999999995
+esol,Ethion,CCOP(=S)(OCC)SCSP(=S)(OCC)OCC,-5.54,384.4870000000002
+esol,probarbital,CCC1(C(C)C)C(=O)NC(=O)NC1=O,-2.21,198.22199999999998
+esol,cortisone acetate,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3C(=O)CC21C,-4.21,402.48700000000025
+esol,Metronidazole,Cc1ncc([N+](=O)[O-])n1CCO,-1.22,171.15599999999998
+esol,p-Chloroaniline,Nc1ccc(Cl)cc1,-1.66,127.574
+esol,"2,2-Dimethylpentanol",CCCC(C)(C)CO,-1.52,116.20399999999998
+esol,Furane,c1ccoc1,-0.82,68.07499999999999
+esol,Methoproptryne,COCCCNc1nc(NC(C)C)nc(SC)n1,-2.928,271.39
+esol,Norea,CN(C)C(=O)NC1CC2CC1C1CCCC21,-3.1710000000000003,222.33199999999994
+esol,t-Butylbenzene ,CC(C)(C)c1ccccc1,-3.66,134.22199999999998
+esol,kebuzone,CC(=O)CCC1C(=O)N(c2ccccc2)N(c2ccccc2)C1=O,-3.27,322.36400000000003
+esol,prednisolone acetate,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)C=CC4(C)C3C(O)CC21C,-4.37,402.48700000000014
+esol,Methyl propyl ether ,CCCOC,-0.39,74.12299999999999
+esol,Isopropyl acetate,CC(=O)OC(C)C,-0.55,102.133
+esol,Bromobenzene,Brc1ccccc1,-2.55,157.01
+esol,Ethyl-p-hydroxybenzoate ,CCOC(=O)c1ccc(O)cc1,-2.35,166.176
+esol,3-Butanoyloxymethylphenytoin,CCCC(=O)OCN1C(=O)NC(c2ccccc2)(c2ccccc2)C1=O,-5.071000000000001,352.39000000000004
+esol,testosterone propionate,CCC(=O)OC1CCC2C3CCC4=CC(=O)CCC4(C)C3CCC12C,-5.37,344.4950000000001
+esol,Coronene,c1cc2ccc3ccc4ccc5ccc6ccc1c1c2c3c4c5c61,-9.332,300.36000000000007
+esol,allopurinol,O=c1[nH]cnc2[nH]ncc12,-2.266,136.114
+esol,Chloroethylene,C=CCl,-1.75,62.499
+esol,diphenamid,CN(C)C(=O)C(c1ccccc1)c1ccccc1,-2.98,239.318
+esol,Tetrabromomethane,BrC(Br)(Br)Br,-3.14,331.62699999999995
+esol,RTI 22,CCN1c2cc(N(C)C)cc(C)c2NC(=O)c2cccnc21,-4.871,296.374
+esol,phthalimide,O=C1NC(=O)c2ccccc21,-2.61,147.13299999999998
+esol,Fenarimol,OC(c1ccc(Cl)cc1)(c1cncnc1)c1ccccc1Cl,-4.38,331.202
+esol,Methyl benzoate ,COC(=O)c1ccccc1,-1.85,136.14999999999998
+esol,1-methyluracil,Cn1ccc(=O)[nH]c1=O,-0.807,126.115
+esol,oxyphenbutazone,CCCCC1C(=O)N(c2ccccc2)N(c2ccc(O)cc2)C1=O,-3.73,324.38000000000005
+esol,"2,2',3,5'-PCB",Clc1ccc(Cl)c(-c2cccc(Cl)c2Cl)c1,-6.47,291.9920000000001
+esol,Quinethazone,CCC1NC(=O)c2cc(S(N)(=O)=O)c(Cl)cc2N1,-3.29,289.7440000000001
+esol,Diuron,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,-3.8,233.09799999999998
+esol,Cyclopentene ,C1=CCCC1,-2.1,68.11900000000001
+esol,alloxantin,O=C1NC(=O)C(O)(C2(O)C(=O)NC(=O)NC2=O)C(=O)N1,-1.99,286.156
+esol,Nonane,CCCCCCCCC,-5.88,128.259
+esol,2-Chlorophenol,Oc1ccccc1Cl,-1.06,128.558
+esol,5-Methylchrysene,Cc1cc2ccccc2c2ccc3ccccc3c12,-6.59,242.321
+esol,Phenetole,CCOc1ccccc1,-2.33,122.16699999999996
+esol,ethyl cinnamate,CCOC(=O)C=Cc1ccccc1,-3.0,176.215
+esol,Terbacil,Cc1[nH]c(=O)n(C(C)(C)C)c(=O)c1Cl,-2.484,216.66799999999998
+esol,Clonazepam,O=C1CN=C(c2ccccc2Cl)c2cc([N+](=O)[O-])ccc2N1,-3.499,315.716
+esol,p-Toluenesulfonamide ,Cc1ccc(S(N)(=O)=O)cc1,-1.74,171.22099999999998
+esol,Chlorbufam,C#CC(C)OC(=O)Nc1cccc(Cl)c1,-2.617,223.659
+esol,2-Methylheptane,CCCCCC(C)C,-5.08,114.23199999999999
+esol,Cyhalothrin,CC1(C)C(C=C(Cl)C(F)(F)F)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1,-8.176,449.8560000000001
+esol,Apazone,CCCC1C(=O)N2C(N(C)C)=Nc3ccc(C)cc3N2C1=O,-3.5380000000000003,300.3620000000001
+esol,Diazepam,CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21,-3.754,284.74600000000004
+esol,2-Methyl-3-pentanol,CCC(O)C(C)C,-0.7,102.17699999999999
+esol,fensulfothion,CCOP(=S)(OCC)Oc1ccc(S(C)=O)cc1,-2.3,308.36100000000005
+esol,borneol,CC1(C)C2CCC1(C)C(O)C2,-2.32,154.253
+esol,Testosterone,CC12CCC(=O)C=C1CCC1C2CCC2(C)C(O)CCC12,-4.02,288.431
+esol,Heptane,CCCCCCC,-4.53,100.205
+esol,1-Napthol,Oc1cccc2ccccc12,-2.22,144.17299999999997
+esol,"cis-1,2-Dimethylcyclohexane",CC1CCCCC1C,-4.3,112.216
+esol,Trimazosin,COc1cc2c(N)nc(N3CCN(C(=O)OCC(C)(C)O)CC3)nc2c(OC)c1OC,-3.638,435.48100000000034
+esol,Cholanthrene,c1cc2c3c(c4ccc5ccccc5c4cc3c1)CC2,-7.85,254.33199999999997
+esol,Medrogestone,CC(=O)C1(C)CCC2C3C=C(C)C4=CC(=O)CCC4(C)C3CCC21C,-5.27,340.5070000000001
+esol,2-Heptanone,CCCCCC(C)=O,-1.45,114.18799999999999
+esol,Acephate,COP(=O)(NC(C)=O)SC,0.54,183.16899999999998
+esol,DEF,CCCCSP(=O)(SCCCC)SCCCC,-5.14,314.5220000000001
+esol,phthalamide,O=C1NC(=O)C2C=CC=CC12,-2.932,149.149
+esol,Trichlomethiazide,NS(=O)(=O)c1cc2c(cc1Cl)NC(C(Cl)Cl)NS2(=O)=O,-2.68,380.66200000000003
+esol,2-Methy-2-Butene,CC=C(C)C,-2.56,70.13499999999999
+esol,"1,2,4-Trimethylbenzene",Cc1ccc(C)c(C)c1,-3.31,120.195
+esol,"2,4,5-Trichlorophenol ",Oc1cc(Cl)c(Cl)cc1Cl,-2.21,197.448
+esol,phenanthridine,c1ccc2c(c1)cnc1ccccc12,-2.78,179.22199999999998
+esol,3-Methyl-3-hexanol,CCCC(C)(O)CC,-0.98,116.20399999999998
+esol,Octane,CCCCCCCC,-5.24,114.232
+esol,Anthracene,c1ccc2cc3ccccc3cc2c1,-6.35,178.23399999999995
+esol,Phenylhydrazine,NNc1ccccc1,0.07,108.14399999999998
+esol,Propionaldehyde,CCC=O,0.58,58.08
+esol,Cyclooctane,C1CCCCCCC1,-4.15,112.21600000000001
+esol,"5,5-Diallylbarbital",C=CCC1(CC=C)C(=O)NC(=O)NC1=O,-2.077,208.21699999999996
+esol,Trichloromethane,ClC(Cl)Cl,-1.17,119.37800000000001
+esol,thiouracil,O=c1ccnc(S)[nH]1,-2.273,128.15599999999998
+esol,Pencycuron,O=C(Nc1ccccc1)N(Cc1ccc(Cl)cc1)C1CCCC1,-5.915,328.84299999999996
+esol,1-Methylcyclohexene ,CC1=CCCCC1,-3.27,96.17300000000002
+esol,2-Ethylhexanal,CCCCC(C=O)CC,-2.13,128.21499999999997
+esol,Khellin,COc1c2occc2c(OC)c2c(=O)cc(C)oc12,-3.0210000000000004,260.24499999999995
+esol,Benzo(j)fluoranthene,c1ccc2c3c(ccc2c1)-c1cccc2cccc-3c12,-8.0,252.31599999999997
+esol,2-Ethylbutanal,CCC(C=O)CC,-1.52,100.16099999999999
+esol,Dipropyl ether,CCCOCCC,-1.62,102.17699999999999
+esol,1-Tetradecanol,CCCCCCCCCCCCCCO,-5.84,214.39299999999994
+esol,"2,3,6-Trichlorophenol",Oc1c(Cl)ccc(Cl)c1Cl,-2.64,197.44799999999998
+esol,Urea,NC(N)=O,0.96,60.056
+esol,1-Pentyne,C#CCCC,-1.64,68.11899999999999
+esol,"1,3-Dibromobenzene",Brc1cccc(Br)c1,-3.54,235.90599999999998
+esol,1-Octadecanol,CCCCCCCCCCCCCCCCCCO,-8.4,270.50099999999986
+esol,Acetanilide,CC(=O)Nc1ccccc1,-1.33,135.16599999999997
+esol,hematein,O=C1C=C2CC3(O)COc4c(ccc(O)c4O)C3=C2C=C1O,-2.7,300.266
+esol,Isonazid,NNC(=O)c1ccncc1,0.009,137.14200000000002
+esol,hydroxychlordene,OC1C=CC2C1C1(Cl)C(Cl)=C(Cl)C2(Cl)C1(Cl)Cl,-5.46,354.8749999999999
+esol,Isopentyl formate,CC(C)CCOC=O,-1.52,116.15999999999998
+esol,Acetophenone,CC(=O)c1ccccc1,-1.28,120.15099999999995
+esol,biquinoline,c1ccc2nc(-c3ccc4ccccc4n3)ccc2c1,-5.4,256.308
+esol,Triethyl phosphate,CCOP(=O)(OCC)OCC,0.43,182.15599999999998
+esol,D-fenchone,CC12CCC(C1)C(C)(C)C2=O,-1.85,152.237
+esol,7-methoxypteridine,COc1cnc2cncnc2n1,-0.91,162.152
+esol,Chlordene,ClC1=C(Cl)C2(Cl)C3CC=CC3C1(Cl)C2(Cl)Cl,-5.64,338.876
+esol,2-Nitropropane,CC(C)[N+](=O)[O-],-0.62,89.094
+esol,Carbazole,c1ccc2c(c1)[nH]c1ccccc12,-5.27,167.21099999999998
+esol,Erythritol,OCC(O)C(O)CO,0.7,122.11999999999999
+esol,Risocaine,CCCOC(=O)c1ccc(N)cc1,-2.452,179.21899999999997
+esol,Azodrin,CNC(=O)C=C(C)OP(=O)(OC)OC,0.6509999999999999,223.16499999999996
+esol,Succinimide,O=C1CCC(=O)N1,0.3,99.089
+esol,"2,3-Dimethylpentane",CCC(C)C(C)C,-4.28,100.20499999999998
+esol,bupirimate,CCCCc1c(C)nc(NCC)nc1OS(=O)(=O)N(C)C,-4.16,316.4270000000001
+esol,RTI 16,CCN1c2ncccc2C(=S)N(C)c2cccnc21,-4.634,270.361
+esol,RTI 9,CCN1C(=O)c2ccccc2Oc2ccccc21,-3.68,239.274
+esol,Tetrahydropyran ,C1CCOCC1,-0.03,86.134
+esol,1-Heptyne,C#CCCCCC,-3.01,96.17299999999999
+esol,osthole,COc1ccc2ccc(=O)oc2c1CC=C(C)C,-4.314,244.28999999999994
+esol,3-Methylcholanthrene,Cc1ccc2c(ccc3c4c5c(cccc5cc32)CC4)c1,-7.92,268.3589999999999
+esol,Ethyl benzoate ,CCOC(=O)c1ccccc1,-2.32,150.177
+esol,1-Chloro-2-methylpropane,CC(C)CCl,-2.0,92.569
+esol,Ethinyl estradiol,C#CC1(O)CCC2C3CCc4cc(O)ccc4C3CCC21C,-4.3,296.41
+esol,methyl laurate,CCCCCCCCCCCC(=O)OC,-4.69,214.34899999999996
+esol,Di-n-propylsulfide,CCCSCCC,-2.58,118.24499999999999
+esol,Napthacene,c1ccc2cc3cc4ccccc4cc3cc2c1,-8.6,228.29399999999998
+esol,1-Bromopentane,CCCCCBr,-3.08,151.047
+esol,trans-2-Heptene ,C/C=C/CCCC,-3.82,98.18899999999998
+esol,Pentylcyclopentane,CCCCCC1CCCC1,-6.08,140.26999999999998
+esol,"2,2',3,5,5',6-PCB",Clc1ccc(Cl)c(-c2c(Cl)c(Cl)cc(Cl)c2Cl)c1,-7.42,360.88200000000006
+esol,"1,1,1-Trichloroethane",CC(Cl)(Cl)Cl,-2.0,133.405
+esol,Monolinuron,CON(C)C(=O)Nc1ccc(Cl)cc1,-2.57,214.652
+esol,Cyclohexyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCCCC2)C(=O)N1,-3.06,196.206
+esol,dimetan,CN(C)C(=O)OC1=CC(=O)CC(C)(C)C1,-0.85,211.26099999999994
+esol,4-Bromotoluene,Cc1ccc(Br)cc1,-3.19,171.03700000000003
+esol,Diethyl ether ,CCOCC,-0.09,74.123
+esol,Rovral,CC(C)NC(=O)N1CC(=O)N(c2cc(Cl)cc(Cl)c2)C1=O,-4.376,330.17100000000005
+esol,Benfluralin,CCCCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],-5.53,335.28200000000004
+esol,"2,4,6-Trimethylphenol",Cc1cc(C)c(O)c(C)c1,-2.05,136.194
+esol,Benzene ,c1ccccc1,-1.64,78.11399999999999
+esol,p-Chloroiodobenzene,Clc1ccc(I)cc1,-4.03,238.45499999999998
+esol,Metoxuron,COc1ccc(NC(=O)N(C)C)cc1Cl,-2.564,228.67899999999997
+esol,propachlor,CC(C)N(C(=O)CCl)c1ccccc1,-2.48,211.69200000000004
+esol,Styrene,C=Cc1ccccc1,-2.82,104.15199999999997
+esol,Dimethoxymethane,COCOC,0.48,76.095
+esol,o-Xylene ,Cc1ccccc1C,-2.8,106.16799999999999
+esol,Butan-2-ol,CCC(C)O,0.47,74.12299999999999
+esol,"1,4-Benzenediol",Oc1ccc(O)cc1,-0.17,110.11199999999998
+esol,estriol,CC12CCC3c4ccc(O)cc4CCC3C1CC(O)C2O,-4.955,288.387
+esol,Benzo(b)fluorene,c1ccc2c(c1)Cc1cc3ccccc3cc1-2,-8.04,216.283
+esol,hydantoin,O=C1CNC(=O)N1,-0.4,100.077
+esol,4-hexylresorcinol,CCCCCCc1ccc(O)cc1O,-2.59,194.27399999999992
+esol,allicin,C=CCSS(=O)CC=C,-0.83,162.27899999999997
+esol,Coumaphos,CCOP(=S)(OCC)Oc1ccc2oc(=O)c(Cl)c(C)c2c1,-5.382000000000001,362.77100000000013
+esol,"5,6-Dimethylchrysene",Cc1c(C)c2c3ccccc3ccc2c2ccccc12,-7.01,256.348
+esol,Betamethasone-17-valerate,CCCCC(=O)OC1(C(=O)CO)C(C)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,-4.71,476.5850000000002
+esol,uric acid,O=c1[nH]c(=O)c2[nH]c(=O)[nH]c2[nH]1,-3.93,168.112
+esol,"2,3,4,6-Tetrachlorophenol",Oc1c(Cl)cc(Cl)c(Cl)c1Cl,-3.1,231.89299999999997
+esol,"1,3-Dichlorobenzene",Clc1cccc(Cl)c1,-3.04,147.004
+esol,DDT,Clc1ccc(C(c2ccc(Cl)cc2)C(Cl)(Cl)Cl)cc1,-7.15,354.491
+esol,Isobutyl formate,CC(C)COC=O,-1.01,102.13299999999998
+esol,thioanisole,CSc1ccccc1,-2.39,124.208
+esol,RTI 13,CCN1c2ncccc2C(=O)Nc2c(C(F)(F)F)cc(C)nc21,-4.207,322.29
+esol,Hexane ,CCCCCC,-3.84,86.178
+esol,methyl nicotinate,COC(=O)c1cccnc1,-0.46,137.138
+esol,Bendroflumethiazide,NS(=O)(=O)c1cc2c(cc1C(F)(F)F)NC(Cc1ccccc1)NS2(=O)=O,-3.59,421.4220000000001
+esol,"2,3,3',4,4',5-PCB",Clc1ccc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)cc1Cl,-7.82,360.88200000000006
+esol,Vinclozolin,C=CC1(C)OC(=O)N(c2cc(Cl)cc(Cl)c2)C1=O,-4.925,286.11400000000003
+esol,Cyanazine,CCNc1nc(Cl)nc(NC(C)(C)C#N)n1,-3.15,240.698
+esol,Triphenylene,c1ccc2c(c1)c1ccccc1c1ccccc21,-6.726,228.29399999999998
+esol,Dienestrol,CC=C(C(=CC)c1ccc(O)cc1)c1ccc(O)cc1,-4.95,266.34
+esol,Di(2-ethylhexyl)-phthalate,CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC,-6.96,390.5640000000003
+esol,2-Ethyl pyridine,CCc1ccccn1,0.51,107.15599999999998
+esol,Naled,COP(=O)(OC)OC(Br)C(Cl)(Cl)Br,-2.28,380.784
+esol,Biphenyl,c1ccc(-c2ccccc2)cc1,-4.345,154.21199999999996
+esol,"2,2',4,4',6,6'-PCB",Clc1cc(Cl)c(-c2c(Cl)cc(Cl)cc2Cl)c(Cl)c1,-8.71,360.88200000000006
+esol,Altretamine,CN(C)c1nc(N(C)C)nc(N(C)C)n1,-3.364,210.285
+esol,"2,4-Dimethyl-2-pentanol ",CC(C)CC(C)(C)O,-0.92,116.20399999999998
+esol,Cycloheptyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCCCCC2)C(=O)N1,-3.168,210.23299999999998
+esol,Fructose,OCC1OC(O)(CO)C(O)C1O,0.64,180.156
+esol,"3,5-Dimethylphenol",Cc1cc(C)cc(O)c1,-1.4,122.16699999999997
+esol,Barban,O=C(Nc1cccc(Cl)c1)OCC#CCCl,-4.37,258.104
+esol,p-Chloroacetanilide,CC(=O)Nc1ccc(Cl)cc1,-2.843,169.611
+esol,"2,2',3,4,5,5',6-PCB",Clc1ccc(Cl)c(-c2c(Cl)c(Cl)c(Cl)c(Cl)c2Cl)c1,-8.94,395.3270000000001
+esol,"2,2-Dimethylbutane",CCC(C)(C)C,-3.55,86.17799999999998
+esol,N-Methylaniline ,CNc1ccccc1,-1.28,107.15599999999998
+esol,"1,4-Pentadiene ",C=CCC=C,-2.09,68.119
+esol,Hydrocortisone 21-acetate,CC(=O)OCC(=O)C1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3C(O)CC21C,-4.88,404.5030000000002
+esol,DNOC,Cc1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,-1.456,198.134
+esol,Lorazepam,O=C1Nc2ccc(Cl)cc2C(c2ccccc2Cl)=NC1O,-3.604,321.163
+esol,3-Chlorophenol,Oc1cccc(Cl)c1,-0.7,128.558
+esol,m-Chlorobromobenzene,Clc1cccc(Br)c1,-3.21,191.45499999999998
+esol,chlorothiazide,NS(=O)(=O)c1cc2c(cc1Cl)N=CNS2(=O)=O,-3.05,295.72900000000004
+esol,5-Methyl-5-ethylbarbituric acid,CCC1(C)C(=O)NC(=O)NC1=O,-1.228,170.16799999999998
+esol,2-Phenoxyethanol,OCCOc1ccccc1,-0.7,138.16599999999997
+esol,Diphenylmethane,c1ccc(Cc2ccccc2)cc1,-4.08,168.239
+esol,3-Octanol,CCCCCC(O)CC,-1.98,130.23099999999997
+esol,Flumetralin,CCN(Cc1c(F)cccc1Cl)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],-6.78,421.7340000000001
+esol,Propazine,CC(C)Nc1nc(Cl)nc(NC(C)C)n1,-4.43,229.71500000000003
+esol,2-Methylpentanol,CCCC(C)CO,-1.11,102.17699999999999
+esol,2-Methyl-2-hexanol,CCCCC(C)(C)O,-1.08,116.20399999999998
+esol,Ethylbenzene,CCc1ccccc1,-2.77,106.16799999999996
+esol,5-(3-Methyl-2-butenyl)-5-ethylbarbital,CCC1(CC=C(C)C)C(=O)NC(=O)NC1=O,-2.253,224.25999999999996
+esol,Heptachlor,ClC1=C(Cl)C2(Cl)C3C(Cl)C=CC3C1(Cl)C2(Cl)Cl,-6.317,373.3209999999999
+esol,butallylonal,C=C(Br)CC1(C(C)CC)C(=O)NC(=O)NC1=O,-2.647,303.156
+esol,Fenpropathrin,CC1(C)C(C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2)C1(C)C,-6.025,349.43000000000006
+esol,Methoprene,COC(C)(C)CCCC(C)CC=CC(C)=CC(=O)OC(C)C,-5.19,310.47800000000007
+esol,Ethyl propionate,CCOC(=O)CC,-0.66,102.133
+esol,Prometryn,CSc1nc(NC(C)C)nc(NC(C)C)n1,-4.1,241.364
+esol,Buturon,C#CC(C)N(C)C(=O)Nc1ccc(Cl)cc1,-3.9,236.702
+esol,"2,3-Dimethylnaphthalene",Cc1cc2ccccc2cc1C,-4.72,156.22799999999998
+esol,"2,4',5-PCB",Clc1ccc(-c2cc(Cl)ccc2Cl)cc1,-6.25,257.547
+esol,"2,3',4,4',5-PCB",Clc1ccc(-c2cc(Cl)c(Cl)c(Cl)c2Cl)c(Cl)c1,-7.39,360.88200000000006
+esol,2-cyanoguanidine,N#CN=C(N)N,-0.31,84.082
+esol,Chloropicrin,O=[N+]([O-])C(Cl)(Cl)Cl,-2.0,164.375
+esol,"2,6-PCB",Clc1cccc(Cl)c1-c1ccccc1,-5.21,223.102
+esol,p-Methoxybenzaldehyde,COc1ccc(C=O)cc1,-1.49,136.14999999999998
+esol,4-Nitroacetanilide,CC(=O)Nc1ccc([N+](=O)[O-])cc1,-2.692,180.16299999999998
+esol,Ethyl heptanoate,CCCCCCC(=O)OCC,-2.74,158.24099999999999
+esol,p-Hydroxyacetanilide,CC(=O)Nc1ccc(O)cc1,-1.03,151.165
+esol,indazole,c1ccc2[nH]ncc2c1,-2.16,118.13899999999998
+esol,triamcinolone acetonide,CC1(C)OC2CC3C4CCC5=CC(=O)C=CC5(C)C4(F)C(O)CC3(C)C2(C(=O)CO)O1,-4.31,434.50400000000025
+esol,guanine,Nc1nc2[nH]cnc2c(=O)[nH]1,-3.583,151.129
+esol,Methyl acetate,COC(C)=O,0.46,74.07900000000001
+esol,Stanolone,CC12CCC3C(CCC4CC(=O)CCC43C)C1CCC2O,-4.743,290.44699999999995
+esol,1-Hexene-3-ol,C=CC(O)CCC,-0.59,100.16099999999999
+esol,norbormide,O=C1NC(=O)C2C3C(C(O)(c4ccccc4)c4ccccn4)=CC(C3=C(c3ccccc3)c3ccccn3)C12,-3.931,511.5810000000002
+esol,Dibutyl ether ,CCCCOCCCC,-1.85,130.231
+esol,1-Dodecanol,CCCCCCCCCCCCO,-4.8,186.33899999999997
+esol,RTI 6,CCN1c2nc(N(C)CCO)ccc2NC(=O)c2cccnc21,-3.36,313.36100000000005
+esol,2-Methyl-2-pentanol,CCCC(C)(C)O,-0.49,102.17699999999998
+esol,Flucytosine,Nc1nc(=O)[nH]cc1F,-0.972,129.09399999999997
+esol,stadacaine,CCCCOc1ccc(C(=O)OCC)c(N(CC)CC)c1,-3.84,293.40700000000004
+esol,2-Methyl-2-heptanol,CCCCCC(C)(C)O,-1.72,130.231
+esol,Hexamethylbenzene,Cc1c(C)c(C)c(C)c(C)c1C,-5.23,162.27599999999998
+esol,Thymol,Cc1ccc(C(C)C)c(O)c1,-2.22,150.22099999999998
+esol,Pteridine,c1cnc2ncncc2n1,0.02,132.12599999999998
+esol,Parathion,CCOP(=S)(OCC)Oc1ccc([N+](=O)[O-])cc1,-4.66,291.26500000000004
+esol,Methane,C,-0.9,16.043
+esol,indoline,c1ccc2c(c1)CCN2,-1.04,119.16699999999999
+esol,1-Nitronapthalene,O=[N+]([O-])c1cccc2ccccc12,-3.54,173.171
+esol,3-Methyl-2-pentanone,CCC(C)C(C)=O,-0.67,100.16099999999999
+esol,isoguanine,Nc1nc(O)nc2nc[nH]c12,-3.401,151.129
+esol,bromadiolone,O=c1oc2ccccc2c(O)c1C(CC(O)c1ccc(-c2ccc(Br)cc2)cc1)c1ccccc1,-4.445,527.4140000000002
+esol,Nitromethane,C[N+](=O)[O-],0.26,61.040000000000006
+esol,Triallate,CC(C)N(C(=O)SCC(Cl)=C(Cl)Cl)C(C)C,-4.88,304.66999999999996
+esol,"1,5-Hexadiene ",C=CCCC=C,-2.68,82.14599999999999
+esol,Indole,c1ccc2[nH]ccc2c1,-1.52,117.15099999999997
+esol,Androstenedione,CC12CCC3C(CCC4=CC(=O)CCC43C)C1CCC2=O,-3.69,286.415
+esol,1-Hexene,C=CCCCC,-3.23,84.16199999999999
+esol,Xipamide,Cc1cccc(C)c1NC(=O)c1cc(S(N)(=O)=O)c(Cl)cc1O,-3.79,354.8150000000001
+esol,Ethylcyclohexane,CCC1CCCCC1,-4.25,112.21600000000001
+esol,2-Nonanone,CCCCCCCC(C)=O,-2.58,142.242
+esol,Mebendazole,COC(=O)Nc1nc2ccc(C(=O)c3ccccc3)cc2[nH]1,-3.88,295.298
+esol,Chloropham,CC(C)OC(=O)Nc1cccc(Cl)c1,-3.38,213.66400000000002
+esol,RTI 12,CCN1c2ncccc2C(=O)N(C)c2ccc(Cl)nc21,-4.114,288.73800000000006
+esol,Carbaryl,CNC(=O)Oc1cccc2ccccc12,-3.224,201.225
+esol,Ethyne,C#C,0.29,26.037999999999997
+esol,"3,5-Dimethylpyridine",Cc1cncc(C)c1,0.38,107.15599999999998
+esol,"1,4-Cyclohexadiene",C1=CCC=CC1,-2.06,80.12999999999998
+esol,Mecarbam,CCOC(=O)N(C)C(=O)CSP(=S)(OCC)OCC,-2.518,329.3800000000001
+esol,1-Phenylethanol,CC(O)c1ccccc1,-0.92,122.16699999999996
+esol,"1,2-Dichloropropane",CC(Cl)CCl,-1.6,112.98700000000001
+esol,2-Ethyl-2-hexanal,CCCC=C(C=O)CC,-2.46,126.19899999999998
+esol,Disulfoton,CCOP(=S)(OCC)SCCSCC,-4.23,274.413
+esol,methyltestosterone acetate,CC(=O)OC1(C)CCC2C3CCC4=CC(=O)CCC4(C)C3CCC21C,-5.284,344.4950000000001
+esol,"2,4,6-PCB",Clc1ccc(-c2c(Cl)cccc2Cl)cc1,-6.14,257.547
+esol,difluron,O=C(NC(=O)c1c(F)cccc1F)Nc1ccc(Cl)cc1,-6.02,310.687
+esol,Triclosan,Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl,-4.46,289.54499999999996
+esol,diisooctyl phthalate,CC(C)CCCCCOC(=O)c1ccccc1C(=O)OCCCCCC(C)C,-6.6370000000000005,390.5640000000002
+esol,Corticosterone,CC12CCC(=O)C=C1CCC1C2C(O)CC2(C)C(C(=O)CO)CCC12,-3.24,346.46700000000016
+esol,"1,3,5-Trimethylbenzene ",Cc1cc(C)cc(C)c1,-3.4,120.19499999999998
+esol,dioctyl phthalate,CCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC,-5.115,390.56400000000036
+esol,1-Pentadecanol,CCCCCCCCCCCCCCCO,-6.35,228.41999999999993
+esol,"2,2',6,6'-PCB",Clc1cccc(Cl)c1-c1c(Cl)cccc1Cl,-7.39,291.99199999999996
+esol,"5,5-Dimethylbarbituric acid",CC1(C)C(=O)NC(=O)NC1=O,-1.742,156.141
+esol,2-Iodopropane,CC(C)I,-2.09,169.993
+esol,"1,2-Dinitrobenzene",O=[N+]([O-])c1ccccc1[N+](=O)[O-],-3.1,168.10799999999995
+esol,3-Methyl-2-butanone,CC(=O)C(C)C,-0.12,86.13399999999999
+esol,Hexadecane,CCCCCCCCCCCCCCCC,-8.4,226.44799999999992
+esol,Tricyclazole,Cc1cccc2sc3nncn3c12,-2.07,189.24300000000002
+esol,2-Octanone,CCCCCCC(C)=O,-2.05,128.21499999999997
+esol,Methyl nonanoate,CCCCCCCCC(=O)OC,-3.38,172.268
+esol,"1,4-Difluorobenzene",Fc1ccc(F)cc1,-1.97,114.094
+esol,Thalidomide,O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1,-2.676,258.233
+esol,Trifluralin,CCCN(CCC)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],-5.68,335.28200000000004
+esol,Ethanol,CCO,1.1,46.069
+esol,Cyclopentyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCCC2)C(=O)N1,-2.349,182.179
+esol,Carbetamide,CCNC(=O)C(C)OC(=O)Nc1ccccc1,-1.83,236.271
+esol,phenothrin,CC(C)=CC1C(C(=O)OCc2cccc(Oc3ccccc3)c2)C1(C)C,-5.24,350.4580000000001
+esol,Cycluron,CN(C)C(=O)NC1CCCCCCC1,-2.218,198.30999999999992
+esol,Mirex,ClC1(Cl)C2(Cl)C3(Cl)C4(Cl)C(Cl)(Cl)C5(Cl)C3(Cl)C1(Cl)C5(Cl)C24Cl,-6.8,545.5460000000002
+esol,1-Bromooctane,CCCCCCCCBr,-5.06,193.128
+esol,Benomyl,CCCCNC(=O)n1c(NC(=O)OC)nc2ccccc21,-4.883,290.323
+esol,aminopyrine,Cc1c(N(C)C)c(=O)n(-c2ccccc2)n1C,-0.364,231.299
+esol,3-Pentanol,CCC(O)CC,-0.24,88.15
+esol,p-Nitrotoluene,Cc1ccc([N+](=O)[O-])cc1,-2.49,137.138
+esol,4-Methylpentanol,CC(C)CCCO,-1.14,102.17699999999999
+esol,Norethisterone,C#CC1(O)CCC2C3CCC4=CC(=O)CCC4(O)C3CCC21C,-4.57,314.42500000000007
+esol,bromopropylate,CC(C)OC(=O)C(O)(c1ccc(Br)cc1)c1ccc(Br)cc1,-4.93,428.12000000000006
+esol,Pyrazon,Nc1cnn(-c2ccccc2)c(=O)c1Cl,-2.878,221.647
+esol,2-Methylbutan-2-ol,CCC(C)(C)O,0.15,88.14999999999998
+esol,p-Cresol,Cc1ccc(O)cc1,-0.73,108.13999999999999
+esol,Ethyl formate,CCOC=O,0.15,74.07900000000001
+esol,"N,N-Dimethylaniline",CN(C)c1ccccc1,-1.92,121.18299999999995
+esol,Decalin,C1CCC2CCCCC2C1,-5.19,138.254
+esol,Butanethiol ,CCCCS,-2.18,90.19099999999999
+esol,Benzo(e)pyrene,c1ccc2c(c1)c1cccc3ccc4cccc2c4c31,-7.8,252.31599999999997
+esol,Tetrachloroethylene,ClC(Cl)=C(Cl)Cl,-2.54,165.834
+esol,3-Pentanone,CCC(=O)CC,-0.28,86.134
+esol,Acrylonitrile,C=CC#N,0.15,53.06399999999999
+esol,Flumethasone,CC1CC2C3CC(F)C4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,-5.613,410.4570000000002
+esol,2-Hexanone,CCCCC(C)=O,-0.8,100.16099999999999
+esol,Terbumeton,CCNc1nc(NC(C)(C)C)nc(OC)n1,-3.239,225.296
+esol,3-Methylheptane,CCCCC(C)CC,-5.16,114.23199999999999
+esol,"1,2-Dibromoethane",BrCCBr,-1.68,187.862
+esol,Isoprocarb,CNC(=O)Oc1ccccc1C(C)C,-2.863,193.24599999999998
+esol,Niridazole,O=C1NCCN1c1ncc([N+](=O)[O-])s1,-3.22,214.20600000000002
+esol,Benzo(a)fluorene,c1ccc2c(c1)Cc1c-2ccc2ccccc12,-6.68,216.283
+esol,2-Chloroanisole,COc1ccccc1Cl,-2.46,142.58499999999998
+esol,Bromophos,COP(=S)(OC)Oc1cc(Cl)c(Br)cc1Cl,-6.09,366.0
+esol,Quinonamid,O=C(CC(Cl)Cl)NC1=C(Cl)C(=O)c2ccccc2C1=O,-5.03,332.57000000000005
+esol,Methyl acrylate,C=CC(=O)OC,-0.22,86.09
+esol,Chloroxuron,CN(C)C(=O)Nc1ccc(Oc2ccc(Cl)cc2)cc1,-4.89,290.75
+esol,Azobenzene,c1ccc(N=Nc2ccccc2)cc1,-4.45,182.226
+esol,4-Isopropyltoluene,Cc1ccc(C(C)C)cc1,-3.77,134.22199999999998
+esol,"2,6-Dichlorophenol",Oc1c(Cl)cccc1Cl,-1.79,163.003
+esol,Sucrose,OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O,0.79,342.297
+esol,d-inositol,OC1C(O)C(O)C(O)C(O)C1O,0.35,180.156
+esol,Dyphylline,Cn1c(=O)c2c(ncn2CC(O)CO)n(C)c1=O,-0.17,254.24599999999995
+esol,Chloramphenicol,O=C(NC(CO)C(O)c1ccc([N+](=O)[O-])cc1)C(Cl)Cl,-2.111,323.13200000000006
+esol,3-Ethyl-3-pentanol,CCC(O)(CC)CC,-0.85,116.204
+esol,Epitostanol,CC12CCC3C(CCC4CC5SC5CC43C)C1CCC2O,-5.41,306.51500000000004
+esol,"1,2-Dibromobenzene",Brc1ccccc1Br,-3.5,235.90599999999998
+esol,"2,4,6-Trichlorophenol",Oc1c(Cl)cc(Cl)cc1Cl,-2.34,197.44799999999998
+esol,oryzalin,CCCN(CCC)c1c([N+](=O)[O-])cc(S(N)(=O)=O)cc1[N+](=O)[O-],-5.16,346.3650000000001
+esol,RTI 20,O=C1c2ccccc2Cc2ccccc2N1CCF,-4.799,255.29199999999997
+esol,"2,4-Dimethyl-3-pentanone",CC(C)C(=O)C(C)C,-1.3,114.18799999999997
+esol,5-(3-Methyl-2-butenyl)-5-isoPrbarbital,CC(C)=CCC1(C(C)C)C(=O)NC(=O)NC1=O,-2.593,238.28699999999998
+esol,gentisin,COC1=CC2OC3C=CC(O)=CC3C(=O)C2C(O)=C1,-2.943,262.261
+esol,Caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O,-0.8759999999999999,194.19399999999996
+esol,Spironolactone,CC(=O)SC1CC2=CC(=O)CCC2(C)C2CCC3(C)C(CCC34CCC(=O)O4)C12,-4.173,416.58300000000025
+esol,"3,4-Dimethylphenol",Cc1ccc(O)cc1C,-1.38,122.16699999999999
+esol,Diphenyl ether ,c1ccc(Oc2ccccc2)cc1,-3.96,170.211
+esol,"2,2',4,4',5,5'-PCB",Clc1cc(Cl)c(-c2cc(Cl)c(Cl)cc2Cl)cc1Cl,-8.56,360.88200000000006
+esol,nicotinamide,NC(=O)c1cccnc1,0.61,122.12699999999997
+esol,Thiophenol ,Sc1ccccc1,-2.12,110.18099999999997
+esol,XMC,CNC(=O)Oc1cc(C)cc(C)c1,-2.5810000000000004,179.219
+esol,Chlordane,ClC1=C(Cl)C2(Cl)C3C(Cl)C(Cl)CC3C1(Cl)C2(Cl)Cl,-6.86,409.7819999999999
+esol,Dimethyldisulfide,CSSC,-1.44,94.20400000000001
+esol,Benzamide,NC(=O)c1ccccc1,-0.96,121.13899999999995
+esol,o-Chlorobromobenzene,Clc1ccccc1Br,-3.19,191.45499999999998
+esol,Monotropitoside,COC(=O)c1ccccc1OC1OC(COC2OCC(O)C(O)C2O)C(O)C(O)C1O,-0.742,446.40500000000003
+esol,3-Heptanol ,CCCCC(O)CC,-1.47,116.20399999999998
+esol,RTI 15,CCN1c2ncccc2C(=O)Nc2c(C)cc(C)nc21,-4.553999999999999,268.32
+esol,"3,5-Dichlorophenol",Oc1cc(Cl)cc(Cl)c1,-1.34,163.003
+esol,1-Methylphenanthrene,Cc1cccc2c1ccc1ccccc12,-5.85,192.261
+esol,2-Ethyl-1-hexanol,CCCCC(CC)CO,-2.11,130.231
+esol,Diallate,CC(C)N(C(=O)SCC(Cl)=CCl)C(C)C,-4.2860000000000005,270.225
+esol,Toluene ,Cc1ccccc1,-2.21,92.14099999999999
+esol,Nitrapyrin,Clc1cccc(C(Cl)(Cl)Cl)n1,-3.76,230.909
+esol,Cycloheptene,C1=CCCCCC1,-3.18,96.173
+esol,Thiram,CN(C)C(=S)SSC(=S)N(C)C,-3.9,240.44400000000002
+esol,Griseofulvin,COC1=CC(=O)CC(C)C12Oc1c(Cl)c(OC)cc(OC)c1C2=O,-3.2460000000000004,352.7700000000001
+esol,1-Decanol,CCCCCCCCCCO,-3.63,158.285
+esol,"3,3-Dimethylpentane",CCC(C)(C)CC,-4.23,100.20499999999998
+esol,vamidothion,CNC(=O)C(C)SCCSP(=O)(OC)OC,1.144,287.34299999999996
+esol,"2,3,4,5-Tetrachlorophenol",Oc1cc(Cl)c(Cl)c(Cl)c1Cl,-3.15,231.893
+esol,Butyraldehyde,CCCC=O,-0.01,72.107
+esol,dexamethasone acetate,CC(=O)OCC(=O)C1(O)C(C)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,-4.9,434.5040000000003
+esol,Butane,CCCC,-2.57,58.123999999999995
+esol,Fluoromethalone,CC(=O)C1(O)CCC2C3CC(C)C4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,-4.099,376.46800000000013
+esol,Pentachloroethane,ClC(Cl)C(Cl)(Cl)Cl,-2.6,202.29500000000002
+esol,Diethyl phthalate ,CCOC(=O)c1ccccc1C(=O)OCC,-2.35,222.23999999999995
+esol,2-Methylpropan-1-ol,CC(C)CO,0.1,74.12299999999999
+esol,Isobutylbenzene,CC(C)Cc1ccccc1,-4.12,134.22199999999998
+esol,Diiodomethane,ICI,-2.34,267.835
+esol,4-Heptanol,CCCC(O)CCC,-1.4,116.204
+esol,Pentyl acetate,CCCCCOC(C)=O,-1.89,130.18699999999998
+esol,"2,3,5,6-Tetrachlorophenol",Oc1c(Cl)c(Cl)cc(Cl)c1Cl,-3.37,231.893
+esol,Propylbenzene ,CCCc1ccccc1,-3.37,120.19499999999995
+esol,"1,2-Dichlorotetrafluoroethane",FC(F)(Cl)C(F)(F)Cl,-2.74,170.92000000000002
+esol,2-butenal,CC=CC=O,0.32,70.09100000000001
+esol,tetramethylurea,CN(C)C(=O)N(C)C,0.94,116.16399999999999
+esol,"1,2,4,5-Tetramethylbenzene",Cc1cc(C)c(C)cc1C,-4.59,134.22199999999998
+esol,norethindrone acetate,C#CC1(OC(C)=O)CCC2C3CCC4=CC(=O)CCC4C3CCC21C,-4.8,340.4630000000001
+esol,Ditalimfos,CCOP(=S)(OCC)N1C(=O)c2ccccc2C1=O,-3.35,299.28800000000007
+esol,salicylanilide,O=C(Nc1ccccc1)c1ccccc1O,-3.59,213.23600000000002
+esol,Sulfallate,C=C(Cl)CSC(=S)N(CC)CC,-3.39,223.79399999999998
+esol,Chloroethane,CCCl,-1.06,64.515
+esol,Mefluidide,CC(=O)Nc1cc(NS(=O)(=O)C(F)(F)F)c(C)cc1C,-3.24,310.297
+esol,Piperine,O=C(C=CC=Cc1ccc2c(c1)OCO2)N1CCCCC1,-3.46,285.343
+esol,cis-2-Pentene,C/C=C\CC,-2.54,70.135
+esol,thiofanox,CNC(=O)ON=C(CSC)C(C)(C)C,-1.62,218.32199999999997
+esol,Cyclooctyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCCCCCC2)C(=O)N1,-2.982,224.25999999999996
+esol,butacarb,CNC(=O)Oc1cc(C(C)(C)C)cc(C(C)(C)C)c1,-4.24,263.381
+esol,Eriodictyol,O=C1CC(c2ccc(O)c(O)c2)Oc2cc(O)cc(O)c21,-3.62,288.255
+esol,Benzophenone,O=C(c1ccccc1)c1ccccc1,-3.12,182.222
+esol,Eicosane,CCCCCCCCCCCCCCCCCCCC,-8.172,282.5559999999999
+esol,hydrazobenzene,c1ccc(NNc2ccccc2)cc1,-2.92,184.242
+esol,2-Ethyl-1-butanol,CCC(CC)CO,-1.17,102.17699999999999
+esol,4-hydroxypyridine,Oc1ccncc1,1.02,95.10099999999998
+esol,"cis 1,2-Dichloroethylene",Cl/C=C\Cl,-1.3,96.94400000000002
+esol,Methylcyclopentane,CC1CCCC1,-3.3,84.162
+esol,4-Methyl-2-pentanol,CC(C)CC(C)O,-0.8,102.17699999999998
+esol,RTI 11,Cc1ccc2c(c1)C(=O)N(C)c1cc(N)ccc1O2,-3.928,254.28900000000002
+esol,"2,2-Dimethylpropanol",CC(C)(C)CO,-0.4,88.14999999999999
+esol,Triadimefon,CC(C)(C)C(=O)C(Oc1ccc(Cl)cc1)n1cncn1,-3.61,293.754
+esol,Isocarboxazid,Cc1cc(C(=O)NNCc2ccccc2)no1,-2.461,231.25500000000002
+esol,Propylene,C=CC,-1.08,42.080999999999996
+esol,Dichlorophen,Oc1ccc(Cl)cc1Cc1cc(Cl)ccc1O,-3.953,269.127
+esol,Desmedipham,CCOC(=O)Nc1cccc(OC(=O)Nc2ccccc2)c1,-4.632,300.314
+esol,Anthraquinone,O=C1c2ccccc2C(=O)c2ccccc21,-5.19,208.21599999999998
+esol,2-Octanol,CCCCCCC(C)O,-2.09,130.231
+esol,Oxycarboxin,CC1=C(C(=O)Nc2ccccc2)S(=O)(=O)CCO1,-2.281,267.306
+esol,Butylbenzene,CCCCc1ccccc1,-4.06,134.22199999999998
+esol,parabanic acid,O=C1NC(=O)C(=O)N1,-0.4,114.05999999999999
+esol,Abate,COP(=S)(OC)Oc1ccc(Sc2ccc(OP(=S)(OC)OC)cc2)cc1,-6.237,466.47900000000016
+esol,Chlorthalidone,NS(=O)(=O)c1cc(C2(O)NC(=O)c3ccccc32)ccc1Cl,-3.451,338.7720000000001
+esol,Isobutyl acetate,CC(=O)OCC(C)C,-1.21,116.15999999999998
+esol,"2,2,3-Trimethylbutane",CC(C)C(C)(C)C,-4.36,100.20499999999998
+esol,"2,3,3',4,4'6-PCB",Clc1ccc(-c2c(Cl)cc(Cl)c(Cl)c2Cl)c(Cl)c1Cl,-7.66,395.3270000000001
+esol,Phthalonitrile,N#Cc1ccccc1C#N,-2.38,128.13399999999996
+esol,m-Nitrotoluene,Cc1cccc([N+](=O)[O-])c1,-2.44,137.138
+esol,halothane,FC(F)(F)C(Cl)Br,-1.71,197.381
+esol,Oxamyl,CNC(=O)ON=C(SC)C(=O)N(C)C,0.106,219.266
+esol,Thiometon,CCSCCSP(=S)(OC)OC,-3.091,246.35899999999998
+esol,2-Methylbutane,CCC(C)C,-3.18,72.151
+esol,Stirofos,COP(=O)(OC)OC(=CCl)c1cc(Cl)c(Cl)cc1Cl,-4.522,365.96400000000006
