@@ -1,0 +1,13 @@
+dataset,model,split,n,rmse,mean_pred_std,z_mean,z_sd,nlpd,spearman_error_std,coverage_50,coverage_68,coverage_90,coverage_95,mean_calibration_error
+freesolv,gpytorch_tanimoto,test,65,4.65,2.091,-1.113,1.873,4.0,0.076,0.4,0.585,0.692,0.769,0.087
+freesolv,gpytorch_tanimoto,valid,64,4.895,2.028,-0.871,2.156,4.292,0.451,0.422,0.469,0.609,0.734,0.145
+freesolv,sklearn_gp_descriptors,test,65,1.959,1.297,-0.209,1.328,1.952,0.503,0.462,0.585,0.846,0.862,0.059
+freesolv,sklearn_gp_descriptors,valid,64,2.752,1.312,-0.461,1.485,2.229,0.732,0.578,0.75,0.875,0.875,0.06
+esol,gpytorch_tanimoto,test,112,1.484,1.324,-0.513,1.035,1.859,-0.236,0.5,0.625,0.875,0.92,0.029
+esol,gpytorch_tanimoto,valid,112,1.448,1.32,-0.453,0.997,1.787,0.098,0.509,0.652,0.848,0.938,0.018
+esol,sklearn_gp_descriptors,test,112,0.788,0.808,-0.165,1.133,1.283,-0.029,0.545,0.679,0.839,0.893,0.043
+esol,sklearn_gp_descriptors,valid,112,0.819,0.826,-0.175,1.045,1.213,0.246,0.554,0.696,0.893,0.938,0.025
+lipophilicity,gpytorch_tanimoto,test,420,0.834,0.767,0.026,1.161,1.297,0.237,0.5,0.655,0.886,0.931,0.013
+lipophilicity,gpytorch_tanimoto,valid,420,0.882,0.788,-0.032,1.078,1.236,0.363,0.507,0.652,0.886,0.945,0.014
+lipophilicity,sklearn_gp_descriptors,test,420,0.802,0.705,0.097,1.158,1.219,0.129,0.469,0.61,0.85,0.921,0.046
+lipophilicity,sklearn_gp_descriptors,valid,420,0.881,0.732,-0.018,1.219,1.324,0.194,0.476,0.657,0.838,0.9,0.027

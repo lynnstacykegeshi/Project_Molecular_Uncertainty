@@ -1,0 +1,4 @@
+dataset,features,model,val_rmse,test_rmse,test_rmse_sd,test_mae,test_r2
+esol,morgan_descriptors,lightgbm,0.823,0.887,0.006,0.662,0.801
+freesolv,descriptors,lightgbm,2.593,2.808,0.073,1.869,0.642
+lipophilicity,morgan_descriptors,xgboost,0.766,0.694,0.006,0.532,0.645

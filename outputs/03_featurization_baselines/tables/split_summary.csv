@@ -1,0 +1,10 @@
+dataset,split,molecules,unique_scaffolds
+freesolv,train,513,5
+freesolv,valid,64,10
+freesolv,test,65,48
+esol,train,893,59
+esol,valid,112,98
+esol,test,112,112
+lipophilicity,train,3360,1568
+lipophilicity,valid,420,420
+lipophilicity,test,420,420

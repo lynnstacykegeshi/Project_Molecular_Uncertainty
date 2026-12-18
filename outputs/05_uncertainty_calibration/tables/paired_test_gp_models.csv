@@ -1,0 +1,4 @@
+dataset,n_test,rmse_sklearn_gp,rmse_gpytorch_gp,rmse_difference,ci_low,ci_high,wilcoxon_p
+freesolv,65,1.9591,4.6501,-2.691,-4.1191,-1.2942,0.0
+esol,112,0.7879,1.4838,-0.6959,-0.9679,-0.4396,0.0
+lipophilicity,420,0.8015,0.8338,-0.0323,-0.0903,0.0247,0.7237

@@ -1,0 +1,4 @@
+dataset,nn_q25,nn_median,nn_q75,share_nn_0.7_or_above
+freesolv,0.45,0.54,0.64,0.199
+esol,0.46,0.56,0.69,0.237
+lipophilicity,0.51,0.72,0.81,0.532

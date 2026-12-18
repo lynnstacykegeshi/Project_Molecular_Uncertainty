@@ -1,0 +1,10 @@
+dataset,model,valid_rmse,test_rmse,test_mae,test_r2,test_mean_pred_std
+freesolv,sklearn_gp_descriptors,2.752,1.959,1.345,0.826,1.297
+freesolv,baseline: lightgbm (descriptors),2.593,2.808,1.869,0.642,
+freesolv,gpytorch_tanimoto,4.895,4.65,2.931,0.019,2.091
+esol,sklearn_gp_descriptors,0.819,0.788,0.598,0.843,0.808
+esol,baseline: lightgbm (morgan_descriptors),0.823,0.887,0.662,0.801,
+esol,gpytorch_tanimoto,1.448,1.484,1.16,0.443,1.324
+lipophilicity,baseline: xgboost (morgan_descriptors),0.766,0.694,0.532,0.645,
+lipophilicity,sklearn_gp_descriptors,0.881,0.802,0.634,0.526,0.705
+lipophilicity,gpytorch_tanimoto,0.882,0.834,0.642,0.487,0.767

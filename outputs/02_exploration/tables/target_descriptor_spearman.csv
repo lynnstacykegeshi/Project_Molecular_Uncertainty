@@ -1,0 +1,10 @@
+,freesolv,esol,lipophilicity
+mol_wt,-0.25,-0.68,0.15
+heavy_atoms,-0.39,-0.64,0.17
+logp,0.36,-0.84,0.39
+tpsa,-0.8,0.11,-0.14
+hbd,-0.62,0.19,-0.19
+hba,-0.72,0.06,0.04
+rotatable_bonds,-0.02,-0.18,0.05
+rings,-0.39,-0.52,0.26
+aromatic_rings,-0.38,-0.42,0.3
